@@ -1,0 +1,45 @@
+{
+  "model": "Yantai-only HGB median, transferable features",
+  "features": [
+    "planned_km",
+    "hour_sin",
+    "hour_cos",
+    "aoi_type"
+  ],
+  "train_orders": 120662,
+  "validation": {
+    "orders": 42737,
+    "model_mae_min": 134.0489582213169,
+    "global_median_mae_min": 159.39043451809908,
+    "mean_actual_min": 272.62690408779275,
+    "missing_planned_distance_pct": 0.8259821700166132
+  },
+  "evaluation": {
+    "source_city_holdout": {
+      "orders": 42994,
+      "model_mae_min": 135.82388090699115,
+      "global_median_mae_min": 159.277341024329,
+      "mean_actual_min": 271.58412801786295,
+      "missing_planned_distance_pct": 0.81406707912732
+    },
+    "external_city": {
+      "orders": 31415,
+      "model_mae_min": 106.31000746263005,
+      "global_median_mae_min": 109.05943020849912,
+      "mean_actual_min": 203.5194970555467,
+      "missing_planned_distance_pct": 3.039949068916123
+    }
+  },
+  "sources": {
+    "Yantai": {
+      "sha256": "2c5e5566ca8e4976e215822d8d5f3d5db157aba0dfe85a952b0cb357dee0ec5d",
+      "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/main/data/delivery_yt-00000-of-00001-cc85c1fcb1d10955.parquet"
+    },
+    "Jilin": {
+      "sha256": "ed0296b83d84f739bb91ab3d3cf1a430cf71e3793e25ddf50f88aa3ef34b51fc",
+      "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/main/data/delivery_jl-00000-of-00001-a4fbefe3c368583c.parquet"
+    }
+  },
+  "raw_external_orders": 31415,
+  "limitations": "Entire Jilin sample evaluated without fitting or calibration on Jilin. This is a cross-city shift test; separate transferable model, not comparable to the main coordinate-aware benchmark. Source dates lack year. No real-world deployment."
+}

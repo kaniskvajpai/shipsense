@@ -1,0 +1,83 @@
+{
+  "selected_routes": 120,
+  "evaluated_routes": 120,
+  "stations": {
+    "DLA3": 8,
+    "DSE4": 7,
+    "DSE5": 8,
+    "DLA9": 14,
+    "DLA7": 22,
+    "DCH4": 7,
+    "DBO2": 8,
+    "DBO3": 7,
+    "DLA8": 12,
+    "DLA5": 4,
+    "DCH3": 2,
+    "DCH1": 5,
+    "DAU1": 4,
+    "DCH2": 3,
+    "DLA4": 4,
+    "DSE2": 4,
+    "DBO1": 1
+  },
+  "skipped": [],
+  "summary": [
+    {
+      "method": "driver",
+      "routes": 120,
+      "stops": 17398,
+      "driving_min": 23853.328333333335,
+      "lateness_min": 479.78500000000014,
+      "late_stops": 24,
+      "objective_min": 24812.898333333334
+    },
+    {
+      "method": "local_search",
+      "routes": 120,
+      "stops": 17398,
+      "driving_min": 25066.328333333335,
+      "lateness_min": 0.0,
+      "late_stops": 0,
+      "objective_min": 25066.328333333335
+    },
+    {
+      "method": "nearest",
+      "routes": 120,
+      "stops": 17398,
+      "driving_min": 24428.985,
+      "lateness_min": 8877.120000000006,
+      "late_stops": 91,
+      "objective_min": 42183.22500000001
+    },
+    {
+      "method": "two_start_search",
+      "routes": 120,
+      "stops": 17398,
+      "driving_min": 24742.035,
+      "lateness_min": 0.0,
+      "late_stops": 0,
+      "objective_min": 24742.035
+    }
+  ],
+  "two_start_beats_driver_objective": 51,
+  "two_start_beats_nearest_objective": 120,
+  "sources": {
+    "route_data.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_build_inputs/route_data.json",
+      "selected_subset_sha256": "6b2b559c07fd97ef14795a2ae222dc4fc357553b8887e54f0e7735178c240472"
+    },
+    "package_data.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_build_inputs/package_data.json",
+      "selected_subset_sha256": "c2e4c2b0c4cba1c3084d7bf1f35b61430a403615dfc88b4a94b05b7dd989f3d5"
+    },
+    "travel_times.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_build_inputs/travel_times.json",
+      "selected_subset_sha256": "0d4f2dd7859e10616c8f322951e2175f4d074c1d6c200d824a66157d8d01198c"
+    },
+    "actual_sequences.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_build_inputs/actual_sequences.json",
+      "selected_subset_sha256": "cc072529935e643a9bfd4a1259b435f45fab87863d87e09bf73155a9fa4a486b"
+    }
+  },
+  "note": "Deterministic first N official matrix instances; baseline driver sequence scored only after optimization. Objective travel + 2\u00d7soft-window lateness; not hard vehicle capacities, actual travel, global optimality or measured savings. Separate from 13-route geometry demo."
+}

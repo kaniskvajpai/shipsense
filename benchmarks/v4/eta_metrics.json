@@ -1,0 +1,4558 @@
+{
+  "version": "eta-v4.0",
+  "selected": "workload_63",
+  "training_rows": 420662,
+  "source_counts": {
+    "train": {
+      "Chongqing": 468690,
+      "Yantai": 120662
+    },
+    "tune": {
+      "Chongqing": 62220,
+      "Yantai": 21519
+    },
+    "calibration": {
+      "Chongqing": 92361,
+      "Yantai": 21196
+    },
+    "test": {
+      "Chongqing": 306997,
+      "Yantai": 42994
+    }
+  },
+  "features": [
+    "planned_km",
+    "hour_sin",
+    "hour_cos",
+    "aoi_type",
+    "backlog",
+    "accepted_hour",
+    "completed_hour",
+    "completed_day",
+    "mean_completed_duration_day"
+  ],
+  "validation": {
+    "global_median": {
+      "orders": 83739,
+      "mae_min": 171.49168248964043,
+      "median_abs_error_min": 83.0,
+      "p90_abs_error_min": 289.0,
+      "rmse_min": 537.2094022288774,
+      "bias_min": -99.85825003881106,
+      "within_30_min_pct": 18.775003284013422
+    },
+    "distance_hour_type": {
+      "orders": 83739,
+      "mae_min": 156.26232810564426,
+      "median_abs_error_min": 69.74645080952635,
+      "p90_abs_error_min": 250.85503618771995,
+      "rmse_min": 520.9331531885316,
+      "bias_min": -96.27311586304124,
+      "within_30_min_pct": 22.361145941556504
+    },
+    "workload_31": {
+      "orders": 83739,
+      "mae_min": 148.51374531216908,
+      "median_abs_error_min": 68.78244735434869,
+      "p90_abs_error_min": 236.1258392759918,
+      "rmse_min": 500.9911016747719,
+      "bias_min": -82.45088652857419,
+      "within_30_min_pct": 23.18632895066815
+    },
+    "workload_63": {
+      "orders": 83739,
+      "mae_min": 147.4715578533769,
+      "median_abs_error_min": 67.76144595022876,
+      "p90_abs_error_min": 235.91599181381505,
+      "rmse_min": 499.1210786249155,
+      "bias_min": -81.40485824965045,
+      "within_30_min_pct": 23.49562330574762
+    }
+  },
+  "rolling_development": [
+    {
+      "from": "07-01",
+      "until": "07-19",
+      "orders": 89426,
+      "mae_min": 159.66128446399443,
+      "median_abs_error_min": 69.42325857476939,
+      "p90_abs_error_min": 264.8184688333414,
+      "rmse_min": 526.1534413788572,
+      "bias_min": -89.09130601017843,
+      "within_30_min_pct": 22.831167669357903
+    },
+    {
+      "from": "07-19",
+      "until": "08-06",
+      "orders": 92389,
+      "mae_min": 142.4182754913972,
+      "median_abs_error_min": 65.45120626375586,
+      "p90_abs_error_min": 219.23408169848685,
+      "rmse_min": 566.3308914621826,
+      "bias_min": -74.44923278440795,
+      "within_30_min_pct": 24.19768587169468
+    }
+  ],
+  "calibration": {
+    "orders": 113557,
+    "global_adjustment_min": 2.962201923638051,
+    "group_adjustments_min": {
+      "0\u20135": 3.44538419256115,
+      "6\u201320": 2.1668012418918465,
+      "21\u201350": 4.168508802070036
+    }
+  },
+  "evaluations": {
+    "Chongqing": {
+      "orders": 306997,
+      "mae_min": 216.7715901976622,
+      "median_abs_error_min": 76.55059344358597,
+      "p90_abs_error_min": 353.4524581820895,
+      "rmse_min": 883.8416587651903,
+      "bias_min": -127.53380509403462,
+      "within_30_min_pct": 20.75460020781962,
+      "coverage_pct": 89.40738834581445,
+      "mean_interval_width_min": 838.6155460945458,
+      "baseline_mae_min": 234.7953530490526,
+      "split": "later_time_holdout (retrospective for Yantai)"
+    },
+    "Yantai": {
+      "orders": 42994,
+      "mae_min": 115.97805750886795,
+      "median_abs_error_min": 76.279508491271,
+      "p90_abs_error_min": 229.46855104379657,
+      "rmse_min": 228.68947170500806,
+      "bias_min": -38.85739715699213,
+      "within_30_min_pct": 21.354142438479787,
+      "coverage_pct": 91.00339582267293,
+      "mean_interval_width_min": 522.7224777448608,
+      "baseline_mae_min": 164.6105968274643,
+      "split": "later_time_holdout (retrospective for Yantai)"
+    },
+    "Jilin": {
+      "orders": 31415,
+      "mae_min": 97.72049513379642,
+      "median_abs_error_min": 74.81184538819215,
+      "p90_abs_error_min": 203.07630602635666,
+      "rmse_min": 137.29370470847712,
+      "bias_min": -28.090536178990785,
+      "within_30_min_pct": 21.005888906573293,
+      "coverage_pct": 94.54082444692025,
+      "mean_interval_width_min": 534.4570429663021,
+      "baseline_mae_min": 106.82845774311635,
+      "split": "external_city (Jilin previously inspected)"
+    },
+    "Shanghai": {
+      "orders": 1483864,
+      "mae_min": 68.60967901796973,
+      "median_abs_error_min": 44.34526584349821,
+      "p90_abs_error_min": 119.17627945844069,
+      "rmse_min": 198.70427696209734,
+      "bias_min": -1.723641922443768,
+      "within_30_min_pct": 35.18462608433118,
+      "coverage_pct": 91.74803081684036,
+      "mean_interval_width_min": 419.62650091020845,
+      "baseline_mae_min": 106.91013596933412,
+      "split": "untouched_external_city"
+    }
+  },
+  "regions": [
+    {
+      "region_id": 10,
+      "orders": 2135,
+      "mae_min": 243.76425610466995,
+      "coverage_pct": 95.40983606557377,
+      "mean_interval_width_min": 1018.9070560631584,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 11,
+      "orders": 1515,
+      "mae_min": 221.19539254217588,
+      "coverage_pct": 76.43564356435644,
+      "mean_interval_width_min": 764.3154251609637,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 15,
+      "orders": 9896,
+      "mae_min": 413.63976008208556,
+      "coverage_pct": 92.33023443815684,
+      "mean_interval_width_min": 1981.5506454004628,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 24,
+      "orders": 8628,
+      "mae_min": 194.38312632370182,
+      "coverage_pct": 87.3667130273528,
+      "mean_interval_width_min": 679.2892401100962,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 40,
+      "orders": 10718,
+      "mae_min": 123.25065358778039,
+      "coverage_pct": 91.44429930957268,
+      "mean_interval_width_min": 609.0733061251361,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 48,
+      "orders": 2006,
+      "mae_min": 258.75767635711475,
+      "coverage_pct": 91.37587238285144,
+      "mean_interval_width_min": 945.9672963101463,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 70,
+      "orders": 8755,
+      "mae_min": 118.33969491239802,
+      "coverage_pct": 88.97772701313535,
+      "mean_interval_width_min": 605.6121172039705,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 74,
+      "orders": 9852,
+      "mae_min": 101.33766788015815,
+      "coverage_pct": 90.34713763702801,
+      "mean_interval_width_min": 492.77951377256363,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 103,
+      "orders": 8521,
+      "mae_min": 108.33372044388958,
+      "coverage_pct": 91.53855181316747,
+      "mean_interval_width_min": 518.0988788367246,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 104,
+      "orders": 5696,
+      "mae_min": 486.52799107175383,
+      "coverage_pct": 85.70926966292134,
+      "mean_interval_width_min": 1603.7985922558125,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 105,
+      "orders": 9478,
+      "mae_min": 152.0131491163944,
+      "coverage_pct": 89.01667018358303,
+      "mean_interval_width_min": 619.2065084134551,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 106,
+      "orders": 1499,
+      "mae_min": 646.3389474079364,
+      "coverage_pct": 83.58905937291527,
+      "mean_interval_width_min": 1488.428021851727,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 107,
+      "orders": 9491,
+      "mae_min": 211.51604921943,
+      "coverage_pct": 89.49531134759245,
+      "mean_interval_width_min": 941.0235415324236,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 109,
+      "orders": 4723,
+      "mae_min": 115.23691200054634,
+      "coverage_pct": 90.28160067753547,
+      "mean_interval_width_min": 617.1166957718759,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 110,
+      "orders": 10500,
+      "mae_min": 94.86435892408473,
+      "coverage_pct": 93.68571428571428,
+      "mean_interval_width_min": 471.9060215891422,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 112,
+      "orders": 5529,
+      "mae_min": 478.8811438609446,
+      "coverage_pct": 89.49177066377283,
+      "mean_interval_width_min": 1451.8095396569856,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 123,
+      "orders": 13498,
+      "mae_min": 526.4326820271679,
+      "coverage_pct": 88.14639205808268,
+      "mean_interval_width_min": 1995.008696304871,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 125,
+      "orders": 2899,
+      "mae_min": 721.5830821246635,
+      "coverage_pct": 86.78854777509486,
+      "mean_interval_width_min": 1803.1175619565336,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 127,
+      "orders": 8237,
+      "mae_min": 133.78594937678707,
+      "coverage_pct": 87.9446400388491,
+      "mean_interval_width_min": 526.6962619823786,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 130,
+      "orders": 5301,
+      "mae_min": 179.090878472964,
+      "coverage_pct": 89.2850405583852,
+      "mean_interval_width_min": 584.963282818153,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 131,
+      "orders": 6007,
+      "mae_min": 383.05633577639753,
+      "coverage_pct": 87.14832695188946,
+      "mean_interval_width_min": 1439.8132330663366,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 132,
+      "orders": 9632,
+      "mae_min": 173.2815260378504,
+      "coverage_pct": 89.26495016611295,
+      "mean_interval_width_min": 646.8022342910738,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 133,
+      "orders": 10093,
+      "mae_min": 124.72685496322241,
+      "coverage_pct": 89.49767165362132,
+      "mean_interval_width_min": 501.3194781830898,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 134,
+      "orders": 1200,
+      "mae_min": 138.49532238863446,
+      "coverage_pct": 99.08333333333333,
+      "mean_interval_width_min": 1329.9974719760962,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 135,
+      "orders": 2230,
+      "mae_min": 603.5646060769922,
+      "coverage_pct": 80.13452914798206,
+      "mean_interval_width_min": 1497.3477016304905,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 136,
+      "orders": 2054,
+      "mae_min": 527.0538710246215,
+      "coverage_pct": 88.46153846153845,
+      "mean_interval_width_min": 1629.7262640880128,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 138,
+      "orders": 2844,
+      "mae_min": 649.9191532352003,
+      "coverage_pct": 85.12658227848101,
+      "mean_interval_width_min": 1832.6665924253557,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 139,
+      "orders": 10535,
+      "mae_min": 66.8096188762962,
+      "coverage_pct": 93.36497389653536,
+      "mean_interval_width_min": 423.32967060425705,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 141,
+      "orders": 9629,
+      "mae_min": 116.52873427318896,
+      "coverage_pct": 91.17249974036764,
+      "mean_interval_width_min": 709.3539507315605,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 142,
+      "orders": 6549,
+      "mae_min": 248.54286592060473,
+      "coverage_pct": 87.26523133302794,
+      "mean_interval_width_min": 831.2083846050134,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 144,
+      "orders": 2724,
+      "mae_min": 116.82944610756077,
+      "coverage_pct": 95.99853157121879,
+      "mean_interval_width_min": 1079.3481622829452,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 145,
+      "orders": 1761,
+      "mae_min": 380.22937002341297,
+      "coverage_pct": 82.39636570130607,
+      "mean_interval_width_min": 844.1698192585455,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 147,
+      "orders": 5761,
+      "mae_min": 116.72361598154725,
+      "coverage_pct": 91.77226176011109,
+      "mean_interval_width_min": 483.49236865523375,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 148,
+      "orders": 8905,
+      "mae_min": 133.71291916774436,
+      "coverage_pct": 86.692869174621,
+      "mean_interval_width_min": 514.0289718440046,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 149,
+      "orders": 10476,
+      "mae_min": 85.77908657546122,
+      "coverage_pct": 93.30851470026728,
+      "mean_interval_width_min": 424.5531648862828,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 150,
+      "orders": 2009,
+      "mae_min": 409.78548439953624,
+      "coverage_pct": 89.24838227974116,
+      "mean_interval_width_min": 1156.9898076423858,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 152,
+      "orders": 2052,
+      "mae_min": 590.1861391796087,
+      "coverage_pct": 88.88888888888889,
+      "mean_interval_width_min": 1885.0085891976548,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 153,
+      "orders": 9186,
+      "mae_min": 201.391961179561,
+      "coverage_pct": 85.70650990637927,
+      "mean_interval_width_min": 648.5805027275713,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 154,
+      "orders": 6079,
+      "mae_min": 463.99138761780716,
+      "coverage_pct": 84.6027307122882,
+      "mean_interval_width_min": 1734.0544964297744,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 155,
+      "orders": 11317,
+      "mae_min": 135.01808169844907,
+      "coverage_pct": 92.11805248740832,
+      "mean_interval_width_min": 549.5310893033126,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 157,
+      "orders": 5170,
+      "mae_min": 242.51111128171203,
+      "coverage_pct": 88.87814313346229,
+      "mean_interval_width_min": 867.0847327257263,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 158,
+      "orders": 9544,
+      "mae_min": 93.92842639659598,
+      "coverage_pct": 90.30804694048616,
+      "mean_interval_width_min": 434.186567254356,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 159,
+      "orders": 3318,
+      "mae_min": 208.07350236418515,
+      "coverage_pct": 87.37191078963231,
+      "mean_interval_width_min": 678.4600019376027,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 160,
+      "orders": 13632,
+      "mae_min": 88.56638282757294,
+      "coverage_pct": 87.30927230046949,
+      "mean_interval_width_min": 410.1189235091795,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 163,
+      "orders": 3983,
+      "mae_min": 397.8329787483882,
+      "coverage_pct": 81.29550590007531,
+      "mean_interval_width_min": 1369.4565607224256,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 166,
+      "orders": 11430,
+      "mae_min": 153.8392538972812,
+      "coverage_pct": 91.0586176727909,
+      "mean_interval_width_min": 590.9885972001979,
+      "city": "Chongqing"
+    },
+    {
+      "region_id": 86,
+      "orders": 4360,
+      "mae_min": 115.19133513042856,
+      "coverage_pct": 89.47247706422019,
+      "mean_interval_width_min": 533.42433961834,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 95,
+      "orders": 909,
+      "mae_min": 153.08174381755103,
+      "coverage_pct": 92.18921892189219,
+      "mean_interval_width_min": 744.6846920194441,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 102,
+      "orders": 2560,
+      "mae_min": 102.62694522817222,
+      "coverage_pct": 90.5078125,
+      "mean_interval_width_min": 473.3051885688049,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 111,
+      "orders": 9261,
+      "mae_min": 99.14647138277151,
+      "coverage_pct": 90.9513011553828,
+      "mean_interval_width_min": 438.5338433638516,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 115,
+      "orders": 3305,
+      "mae_min": 128.22387900077254,
+      "coverage_pct": 85.62783661119516,
+      "mean_interval_width_min": 518.3686164090639,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 118,
+      "orders": 237,
+      "mae_min": 139.03574654854992,
+      "coverage_pct": 88.18565400843882,
+      "mean_interval_width_min": 574.2155567645483,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 128,
+      "orders": 4050,
+      "mae_min": 91.491021367268,
+      "coverage_pct": 92.22222222222223,
+      "mean_interval_width_min": 399.49611139220934,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 137,
+      "orders": 2103,
+      "mae_min": 83.59740438023002,
+      "coverage_pct": 91.82120779838327,
+      "mean_interval_width_min": 464.8440979927736,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 140,
+      "orders": 3939,
+      "mae_min": 136.45896805781936,
+      "coverage_pct": 90.55597867479057,
+      "mean_interval_width_min": 570.9394205137555,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 143,
+      "orders": 2266,
+      "mae_min": 60.72162760091873,
+      "coverage_pct": 94.43954104148278,
+      "mean_interval_width_min": 408.90451785920715,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 146,
+      "orders": 502,
+      "mae_min": 523.7775165069147,
+      "coverage_pct": 91.23505976095618,
+      "mean_interval_width_min": 2310.2647900472625,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 151,
+      "orders": 1823,
+      "mae_min": 91.23366132752722,
+      "coverage_pct": 91.1684037301152,
+      "mean_interval_width_min": 471.9234482761932,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 156,
+      "orders": 2038,
+      "mae_min": 90.50058508487464,
+      "coverage_pct": 92.198233562316,
+      "mean_interval_width_min": 420.3482759639144,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 161,
+      "orders": 1046,
+      "mae_min": 138.0927480652263,
+      "coverage_pct": 89.67495219885278,
+      "mean_interval_width_min": 520.9811043188128,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 162,
+      "orders": 564,
+      "mae_min": 557.7233134093534,
+      "coverage_pct": 87.05673758865248,
+      "mean_interval_width_min": 1659.192823276165,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 164,
+      "orders": 1392,
+      "mae_min": 135.3279735182549,
+      "coverage_pct": 91.0919540229885,
+      "mean_interval_width_min": 664.9713729085487,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 167,
+      "orders": 2639,
+      "mae_min": 85.18347897286378,
+      "coverage_pct": 96.21068586585828,
+      "mean_interval_width_min": 490.68451391340363,
+      "city": "Yantai"
+    },
+    {
+      "region_id": 31,
+      "orders": 8818,
+      "mae_min": 87.50496713519185,
+      "coverage_pct": 98.16284871853028,
+      "mean_interval_width_min": 530.6774694135001,
+      "city": "Jilin"
+    },
+    {
+      "region_id": 53,
+      "orders": 10365,
+      "mae_min": 95.22105875357211,
+      "coverage_pct": 92.46502653159672,
+      "mean_interval_width_min": 507.5110624021265,
+      "city": "Jilin"
+    },
+    {
+      "region_id": 129,
+      "orders": 8653,
+      "mae_min": 101.17670326740841,
+      "coverage_pct": 93.10065873107592,
+      "mean_interval_width_min": 531.0060774634275,
+      "city": "Jilin"
+    },
+    {
+      "region_id": 165,
+      "orders": 3579,
+      "mae_min": 121.77207797609195,
+      "coverage_pct": 95.11036602402906,
+      "mean_interval_width_min": 630.1498545429056,
+      "city": "Jilin"
+    },
+    {
+      "region_id": 1,
+      "orders": 31110,
+      "mae_min": 68.08131921252652,
+      "coverage_pct": 92.31436837029894,
+      "mean_interval_width_min": 441.78427685358616,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 2,
+      "orders": 45617,
+      "mae_min": 60.97417171294769,
+      "coverage_pct": 92.68693688756385,
+      "mean_interval_width_min": 394.6482102028675,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 5,
+      "orders": 23554,
+      "mae_min": 62.63876562994906,
+      "coverage_pct": 88.2779994905324,
+      "mean_interval_width_min": 381.9094047252071,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 6,
+      "orders": 29793,
+      "mae_min": 210.28087211846258,
+      "coverage_pct": 94.19326687476925,
+      "mean_interval_width_min": 1061.1025073183405,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 7,
+      "orders": 24777,
+      "mae_min": 54.417843123825996,
+      "coverage_pct": 94.86217056140775,
+      "mean_interval_width_min": 467.83735725096074,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 8,
+      "orders": 49213,
+      "mae_min": 51.18819492343918,
+      "coverage_pct": 93.24162314835512,
+      "mean_interval_width_min": 367.5986913286328,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 9,
+      "orders": 41362,
+      "mae_min": 109.39752548751069,
+      "coverage_pct": 81.79246651515885,
+      "mean_interval_width_min": 495.7873776951079,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 13,
+      "orders": 24318,
+      "mae_min": 76.56717661705616,
+      "coverage_pct": 90.34460070729502,
+      "mean_interval_width_min": 411.05150473404257,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 16,
+      "orders": 4842,
+      "mae_min": 61.013542104230524,
+      "coverage_pct": 93.9487814952499,
+      "mean_interval_width_min": 413.11413478171806,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 17,
+      "orders": 25274,
+      "mae_min": 62.012795281322454,
+      "coverage_pct": 88.76315581229723,
+      "mean_interval_width_min": 377.13928070388107,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 18,
+      "orders": 20434,
+      "mae_min": 47.60083678012762,
+      "coverage_pct": 95.78154056963884,
+      "mean_interval_width_min": 356.93738227469703,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 20,
+      "orders": 23974,
+      "mae_min": 55.71804441644665,
+      "coverage_pct": 94.98206390256111,
+      "mean_interval_width_min": 374.8022186563399,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 21,
+      "orders": 24762,
+      "mae_min": 60.5333979826515,
+      "coverage_pct": 91.59195541555609,
+      "mean_interval_width_min": 418.2092267542283,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 22,
+      "orders": 26424,
+      "mae_min": 45.38755652450019,
+      "coverage_pct": 95.68952467453829,
+      "mean_interval_width_min": 402.77094163262916,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 25,
+      "orders": 41649,
+      "mae_min": 53.61806323425801,
+      "coverage_pct": 92.29273211841821,
+      "mean_interval_width_min": 407.80545835603436,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 29,
+      "orders": 51750,
+      "mae_min": 45.51952100293496,
+      "coverage_pct": 94.5352657004831,
+      "mean_interval_width_min": 376.1662364159412,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 32,
+      "orders": 17415,
+      "mae_min": 52.591786578841486,
+      "coverage_pct": 94.30376112546655,
+      "mean_interval_width_min": 363.70211878710796,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 33,
+      "orders": 25544,
+      "mae_min": 48.96619217268625,
+      "coverage_pct": 95.67804572502348,
+      "mean_interval_width_min": 396.3608266724191,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 37,
+      "orders": 15975,
+      "mae_min": 41.603751067676455,
+      "coverage_pct": 96.76369327073553,
+      "mean_interval_width_min": 377.6560828320571,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 38,
+      "orders": 28256,
+      "mae_min": 84.69722152573898,
+      "coverage_pct": 85.28100226500567,
+      "mean_interval_width_min": 465.67966484002494,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 41,
+      "orders": 34522,
+      "mae_min": 58.048382977883726,
+      "coverage_pct": 92.13834656161288,
+      "mean_interval_width_min": 378.43509535621683,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 42,
+      "orders": 65045,
+      "mae_min": 53.522328188356454,
+      "coverage_pct": 92.32070105311708,
+      "mean_interval_width_min": 382.95524586837234,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 44,
+      "orders": 46940,
+      "mae_min": 55.18906179980776,
+      "coverage_pct": 92.7886663826161,
+      "mean_interval_width_min": 355.373961078551,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 45,
+      "orders": 57148,
+      "mae_min": 125.4752308188176,
+      "coverage_pct": 81.58115769580738,
+      "mean_interval_width_min": 465.7348591312594,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 46,
+      "orders": 41293,
+      "mae_min": 48.43034975383074,
+      "coverage_pct": 93.32574528370426,
+      "mean_interval_width_min": 364.8659792097674,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 50,
+      "orders": 19697,
+      "mae_min": 53.00733232579438,
+      "coverage_pct": 93.11570289891861,
+      "mean_interval_width_min": 405.2086069449225,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 51,
+      "orders": 18380,
+      "mae_min": 58.04939973660361,
+      "coverage_pct": 93.71055495103373,
+      "mean_interval_width_min": 391.7773503870911,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 52,
+      "orders": 18102,
+      "mae_min": 255.43589481337028,
+      "coverage_pct": 83.46039111700364,
+      "mean_interval_width_min": 667.6564102896547,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 54,
+      "orders": 28631,
+      "mae_min": 65.79548684415536,
+      "coverage_pct": 93.36034368342007,
+      "mean_interval_width_min": 434.9616203957995,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 57,
+      "orders": 35172,
+      "mae_min": 47.133877826782665,
+      "coverage_pct": 95.49357443420902,
+      "mean_interval_width_min": 361.6219205116281,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 61,
+      "orders": 34054,
+      "mae_min": 54.55041734590233,
+      "coverage_pct": 93.85681564573912,
+      "mean_interval_width_min": 375.4172309559061,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 63,
+      "orders": 23150,
+      "mae_min": 55.31131150041969,
+      "coverage_pct": 93.39524838012959,
+      "mean_interval_width_min": 360.6732229692019,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 64,
+      "orders": 12293,
+      "mae_min": 59.494373257311985,
+      "coverage_pct": 95.0378264052713,
+      "mean_interval_width_min": 406.0726291390244,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 65,
+      "orders": 23283,
+      "mae_min": 53.399654573191015,
+      "coverage_pct": 94.3177425589486,
+      "mean_interval_width_min": 391.8910072481755,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 66,
+      "orders": 35008,
+      "mae_min": 56.992043545146565,
+      "coverage_pct": 93.55575868372942,
+      "mean_interval_width_min": 414.1713592002632,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 68,
+      "orders": 22521,
+      "mae_min": 53.10562158219498,
+      "coverage_pct": 92.97988544025576,
+      "mean_interval_width_min": 430.5336150585734,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 69,
+      "orders": 28320,
+      "mae_min": 56.29876878306211,
+      "coverage_pct": 92.8566384180791,
+      "mean_interval_width_min": 375.8232716038739,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 71,
+      "orders": 48379,
+      "mae_min": 87.42284255707618,
+      "coverage_pct": 89.29494202029807,
+      "mean_interval_width_min": 429.2211207256475,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 72,
+      "orders": 1,
+      "mae_min": 364.6148694785322,
+      "coverage_pct": 0.0,
+      "mean_interval_width_min": 2520.761839713121,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 73,
+      "orders": 21218,
+      "mae_min": 55.81204291543456,
+      "coverage_pct": 88.89622019040438,
+      "mean_interval_width_min": 408.0450354167614,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 76,
+      "orders": 16343,
+      "mae_min": 81.33421678926882,
+      "coverage_pct": 90.28330171939056,
+      "mean_interval_width_min": 420.6407718823208,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 77,
+      "orders": 43740,
+      "mae_min": 71.70360979660539,
+      "coverage_pct": 87.33882030178326,
+      "mean_interval_width_min": 367.85392038000896,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 78,
+      "orders": 40062,
+      "mae_min": 67.74335565824094,
+      "coverage_pct": 91.9350007488393,
+      "mean_interval_width_min": 435.80949689008446,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 80,
+      "orders": 18492,
+      "mae_min": 46.866050724589506,
+      "coverage_pct": 95.23577763357127,
+      "mean_interval_width_min": 382.9233124830516,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 81,
+      "orders": 20482,
+      "mae_min": 49.19194314738815,
+      "coverage_pct": 93.2184356996387,
+      "mean_interval_width_min": 439.5460251267178,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 84,
+      "orders": 39348,
+      "mae_min": 49.04642457748136,
+      "coverage_pct": 93.41262580054894,
+      "mean_interval_width_min": 339.74700098960255,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 85,
+      "orders": 15712,
+      "mae_min": 45.901620502893884,
+      "coverage_pct": 93.22810590631364,
+      "mean_interval_width_min": 470.94495457482685,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 87,
+      "orders": 54841,
+      "mae_min": 56.661498320600124,
+      "coverage_pct": 94.25976915081782,
+      "mean_interval_width_min": 401.6956816197573,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 90,
+      "orders": 26344,
+      "mae_min": 57.399643678775625,
+      "coverage_pct": 92.0589128454297,
+      "mean_interval_width_min": 404.52400383055993,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 92,
+      "orders": 12974,
+      "mae_min": 193.23627005673518,
+      "coverage_pct": 84.71558501618622,
+      "mean_interval_width_min": 630.1905879967585,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 93,
+      "orders": 6325,
+      "mae_min": 89.13516618349654,
+      "coverage_pct": 88.94861660079052,
+      "mean_interval_width_min": 440.18491693778486,
+      "city": "Shanghai"
+    },
+    {
+      "region_id": 160,
+      "orders": 1,
+      "mae_min": 297.34740106300876,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 3010.0989432056904,
+      "city": "Shanghai"
+    }
+  ],
+  "daily": [
+    {
+      "date": "09-25",
+      "orders": 4581,
+      "mae_min": 195.79977878417574,
+      "coverage_pct": 90.46059812268064,
+      "mean_interval_width_min": 850.8203241797011,
+      "city": "Chongqing"
+    },
+    {
+      "date": "09-26",
+      "orders": 4792,
+      "mae_min": 198.94645059548213,
+      "coverage_pct": 90.58848080133556,
+      "mean_interval_width_min": 905.0638900540309,
+      "city": "Chongqing"
+    },
+    {
+      "date": "09-27",
+      "orders": 5103,
+      "mae_min": 206.38361765790782,
+      "coverage_pct": 90.39780521262003,
+      "mean_interval_width_min": 842.6381597979279,
+      "city": "Chongqing"
+    },
+    {
+      "date": "09-28",
+      "orders": 5319,
+      "mae_min": 185.21880165362487,
+      "coverage_pct": 90.26132731716488,
+      "mean_interval_width_min": 774.2306278441773,
+      "city": "Chongqing"
+    },
+    {
+      "date": "09-29",
+      "orders": 5001,
+      "mae_min": 170.0309570908388,
+      "coverage_pct": 91.14177164567087,
+      "mean_interval_width_min": 802.8117330621517,
+      "city": "Chongqing"
+    },
+    {
+      "date": "09-30",
+      "orders": 4743,
+      "mae_min": 193.62937655027454,
+      "coverage_pct": 90.5123339658444,
+      "mean_interval_width_min": 772.549153660084,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-01",
+      "orders": 4516,
+      "mae_min": 227.25947492532663,
+      "coverage_pct": 90.27900797165633,
+      "mean_interval_width_min": 829.5185205040793,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-02",
+      "orders": 5197,
+      "mae_min": 248.36980352039856,
+      "coverage_pct": 89.05137579372715,
+      "mean_interval_width_min": 795.6820805149382,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-03",
+      "orders": 5605,
+      "mae_min": 275.2554227955898,
+      "coverage_pct": 88.65298840321142,
+      "mean_interval_width_min": 790.8135408594243,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-04",
+      "orders": 4944,
+      "mae_min": 242.99502006344758,
+      "coverage_pct": 88.97653721682848,
+      "mean_interval_width_min": 796.305443536691,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-05",
+      "orders": 5037,
+      "mae_min": 239.55281760990164,
+      "coverage_pct": 89.79551320230296,
+      "mean_interval_width_min": 860.984047885979,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-06",
+      "orders": 4442,
+      "mae_min": 220.465736513254,
+      "coverage_pct": 90.90499774876182,
+      "mean_interval_width_min": 899.7207698203272,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-07",
+      "orders": 5394,
+      "mae_min": 194.45114625011277,
+      "coverage_pct": 91.30515387467557,
+      "mean_interval_width_min": 829.9770387821842,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-08",
+      "orders": 5797,
+      "mae_min": 190.6742254813517,
+      "coverage_pct": 90.78833879592892,
+      "mean_interval_width_min": 790.4799426659455,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-09",
+      "orders": 6654,
+      "mae_min": 207.96385954989597,
+      "coverage_pct": 90.15629696423204,
+      "mean_interval_width_min": 816.4386204982791,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-10",
+      "orders": 5429,
+      "mae_min": 223.80426686723487,
+      "coverage_pct": 89.68502486645791,
+      "mean_interval_width_min": 789.2477961230694,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-11",
+      "orders": 5545,
+      "mae_min": 188.08776762234314,
+      "coverage_pct": 90.18935978358881,
+      "mean_interval_width_min": 771.1980170123788,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-12",
+      "orders": 5984,
+      "mae_min": 205.42637248284683,
+      "coverage_pct": 90.44117647058823,
+      "mean_interval_width_min": 768.64386791381,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-13",
+      "orders": 10467,
+      "mae_min": 213.8726273382055,
+      "coverage_pct": 89.72962644501767,
+      "mean_interval_width_min": 846.6672438879359,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-14",
+      "orders": 10019,
+      "mae_min": 202.20981597722312,
+      "coverage_pct": 89.23046212196826,
+      "mean_interval_width_min": 837.6003544638295,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-15",
+      "orders": 9761,
+      "mae_min": 249.21113177116533,
+      "coverage_pct": 88.83311136154083,
+      "mean_interval_width_min": 754.0440306228811,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-16",
+      "orders": 9630,
+      "mae_min": 205.68067497362262,
+      "coverage_pct": 89.56386292834891,
+      "mean_interval_width_min": 856.1547980169697,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-17",
+      "orders": 9349,
+      "mae_min": 247.3030383954443,
+      "coverage_pct": 88.27682105037972,
+      "mean_interval_width_min": 928.6795306128588,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-18",
+      "orders": 10430,
+      "mae_min": 226.74127055133897,
+      "coverage_pct": 88.76318312559923,
+      "mean_interval_width_min": 836.8264548205012,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-19",
+      "orders": 9697,
+      "mae_min": 214.46907921776582,
+      "coverage_pct": 88.21284933484583,
+      "mean_interval_width_min": 858.5482531385335,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-20",
+      "orders": 8765,
+      "mae_min": 209.0260662456824,
+      "coverage_pct": 88.1688533941814,
+      "mean_interval_width_min": 835.0644852030364,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-21",
+      "orders": 13231,
+      "mae_min": 217.97001142736323,
+      "coverage_pct": 89.509485299675,
+      "mean_interval_width_min": 858.8210471746792,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-22",
+      "orders": 12858,
+      "mae_min": 220.57254134177577,
+      "coverage_pct": 88.57520609737128,
+      "mean_interval_width_min": 849.9614385668929,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-23",
+      "orders": 11420,
+      "mae_min": 192.80584950988535,
+      "coverage_pct": 89.50963222416813,
+      "mean_interval_width_min": 849.7940690485665,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-24",
+      "orders": 11621,
+      "mae_min": 215.32517573707912,
+      "coverage_pct": 89.51897427071681,
+      "mean_interval_width_min": 895.1687746924,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-25",
+      "orders": 12767,
+      "mae_min": 214.6278745995019,
+      "coverage_pct": 89.11255580794236,
+      "mean_interval_width_min": 903.7941137737472,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-26",
+      "orders": 14172,
+      "mae_min": 212.175771434855,
+      "coverage_pct": 89.37341236240475,
+      "mean_interval_width_min": 810.0526856065369,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-27",
+      "orders": 13005,
+      "mae_min": 211.98245328874677,
+      "coverage_pct": 89.38100730488274,
+      "mean_interval_width_min": 819.2849054211756,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-28",
+      "orders": 12770,
+      "mae_min": 218.0360269396598,
+      "coverage_pct": 88.51213782302271,
+      "mean_interval_width_min": 855.2073882652393,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-29",
+      "orders": 10911,
+      "mae_min": 240.62110341249206,
+      "coverage_pct": 89.04774997708735,
+      "mean_interval_width_min": 866.9884232599461,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-30",
+      "orders": 11129,
+      "mae_min": 197.53387233930923,
+      "coverage_pct": 89.91823164704826,
+      "mean_interval_width_min": 819.9833287751641,
+      "city": "Chongqing"
+    },
+    {
+      "date": "10-31",
+      "orders": 10910,
+      "mae_min": 256.32367936428716,
+      "coverage_pct": 88.47846012832264,
+      "mean_interval_width_min": 860.2541280488358,
+      "city": "Chongqing"
+    },
+    {
+      "date": "11-13",
+      "orders": 1,
+      "mae_min": 109.80509837270225,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 2015.0675152628412,
+      "city": "Chongqing"
+    },
+    {
+      "date": "12-08",
+      "orders": 1,
+      "mae_min": 18990.919316486375,
+      "coverage_pct": 0.0,
+      "mean_interval_width_min": 3431.084338671573,
+      "city": "Chongqing"
+    },
+    {
+      "date": "09-25",
+      "orders": 1047,
+      "mae_min": 109.59139101309816,
+      "coverage_pct": 91.30850047755492,
+      "mean_interval_width_min": 504.3370052530035,
+      "city": "Yantai"
+    },
+    {
+      "date": "09-26",
+      "orders": 904,
+      "mae_min": 126.47201046350794,
+      "coverage_pct": 91.03982300884957,
+      "mean_interval_width_min": 552.9411525401554,
+      "city": "Yantai"
+    },
+    {
+      "date": "09-27",
+      "orders": 1196,
+      "mae_min": 109.96828969392533,
+      "coverage_pct": 92.7257525083612,
+      "mean_interval_width_min": 505.12031858135066,
+      "city": "Yantai"
+    },
+    {
+      "date": "09-28",
+      "orders": 1123,
+      "mae_min": 104.13040045429709,
+      "coverage_pct": 90.56099732858415,
+      "mean_interval_width_min": 485.8424927955208,
+      "city": "Yantai"
+    },
+    {
+      "date": "09-29",
+      "orders": 1041,
+      "mae_min": 109.08067162308086,
+      "coverage_pct": 92.12295869356389,
+      "mean_interval_width_min": 526.666056353709,
+      "city": "Yantai"
+    },
+    {
+      "date": "09-30",
+      "orders": 988,
+      "mae_min": 116.3893259383282,
+      "coverage_pct": 89.87854251012146,
+      "mean_interval_width_min": 514.242395644056,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-01",
+      "orders": 881,
+      "mae_min": 104.21395905803122,
+      "coverage_pct": 91.03291713961409,
+      "mean_interval_width_min": 533.3084817643283,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-02",
+      "orders": 990,
+      "mae_min": 119.35545429181377,
+      "coverage_pct": 93.63636363636364,
+      "mean_interval_width_min": 538.9936712579535,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-03",
+      "orders": 1025,
+      "mae_min": 119.22103151094787,
+      "coverage_pct": 92.48780487804879,
+      "mean_interval_width_min": 559.5827042646044,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-04",
+      "orders": 1168,
+      "mae_min": 119.69941326066909,
+      "coverage_pct": 90.32534246575342,
+      "mean_interval_width_min": 530.7769600287902,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-05",
+      "orders": 1066,
+      "mae_min": 109.36228961203568,
+      "coverage_pct": 91.83864915572232,
+      "mean_interval_width_min": 514.1172975760232,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-06",
+      "orders": 1189,
+      "mae_min": 123.14457201753986,
+      "coverage_pct": 91.9259882253995,
+      "mean_interval_width_min": 515.8816141804408,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-07",
+      "orders": 1068,
+      "mae_min": 109.00074225918176,
+      "coverage_pct": 90.73033707865169,
+      "mean_interval_width_min": 539.7366424846539,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-08",
+      "orders": 1160,
+      "mae_min": 112.08279702914679,
+      "coverage_pct": 91.98275862068965,
+      "mean_interval_width_min": 532.0178651531919,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-09",
+      "orders": 1120,
+      "mae_min": 109.71097158485766,
+      "coverage_pct": 92.41071428571429,
+      "mean_interval_width_min": 521.1388948440427,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-10",
+      "orders": 1018,
+      "mae_min": 117.77399671917736,
+      "coverage_pct": 92.82907662082515,
+      "mean_interval_width_min": 509.0088536880872,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-11",
+      "orders": 1031,
+      "mae_min": 100.1520507456006,
+      "coverage_pct": 91.07662463627545,
+      "mean_interval_width_min": 498.7339376082087,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-12",
+      "orders": 1116,
+      "mae_min": 108.1037960041076,
+      "coverage_pct": 92.38351254480287,
+      "mean_interval_width_min": 510.6968686900627,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-13",
+      "orders": 1219,
+      "mae_min": 109.64039729385273,
+      "coverage_pct": 92.78096800656276,
+      "mean_interval_width_min": 508.3871486028234,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-14",
+      "orders": 1130,
+      "mae_min": 109.72892409030537,
+      "coverage_pct": 92.12389380530973,
+      "mean_interval_width_min": 501.3320575197043,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-15",
+      "orders": 1177,
+      "mae_min": 121.82041622582497,
+      "coverage_pct": 88.1053525913339,
+      "mean_interval_width_min": 490.7158571487508,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-16",
+      "orders": 1150,
+      "mae_min": 112.14339209533985,
+      "coverage_pct": 93.65217391304348,
+      "mean_interval_width_min": 538.1994983447161,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-17",
+      "orders": 1122,
+      "mae_min": 119.88416910345042,
+      "coverage_pct": 89.39393939393939,
+      "mean_interval_width_min": 518.7744400687329,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-18",
+      "orders": 1105,
+      "mae_min": 108.54237989926104,
+      "coverage_pct": 91.49321266968326,
+      "mean_interval_width_min": 491.97483444185866,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-19",
+      "orders": 1014,
+      "mae_min": 116.86096530590746,
+      "coverage_pct": 92.1104536489152,
+      "mean_interval_width_min": 539.4985592780457,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-20",
+      "orders": 915,
+      "mae_min": 108.33490819145504,
+      "coverage_pct": 89.2896174863388,
+      "mean_interval_width_min": 524.4078166968254,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-21",
+      "orders": 1681,
+      "mae_min": 127.68453620191467,
+      "coverage_pct": 92.5639500297442,
+      "mean_interval_width_min": 619.4403428068853,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-22",
+      "orders": 1401,
+      "mae_min": 123.63270397531085,
+      "coverage_pct": 89.57887223411849,
+      "mean_interval_width_min": 566.6399433097725,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-23",
+      "orders": 1348,
+      "mae_min": 116.84460186132326,
+      "coverage_pct": 90.72700296735906,
+      "mean_interval_width_min": 515.6197185945608,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-24",
+      "orders": 1218,
+      "mae_min": 121.98502423587435,
+      "coverage_pct": 87.84893267651888,
+      "mean_interval_width_min": 536.1521624348549,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-25",
+      "orders": 1356,
+      "mae_min": 117.01775053579755,
+      "coverage_pct": 90.2654867256637,
+      "mean_interval_width_min": 494.4789698473948,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-26",
+      "orders": 1450,
+      "mae_min": 124.62986967273883,
+      "coverage_pct": 89.79310344827586,
+      "mean_interval_width_min": 484.5894801709227,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-27",
+      "orders": 1566,
+      "mae_min": 107.46768805107091,
+      "coverage_pct": 90.99616858237547,
+      "mean_interval_width_min": 486.73315066280367,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-28",
+      "orders": 1356,
+      "mae_min": 134.45801952534845,
+      "coverage_pct": 87.61061946902655,
+      "mean_interval_width_min": 524.991638722801,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-29",
+      "orders": 1241,
+      "mae_min": 125.68529716323312,
+      "coverage_pct": 88.55761482675261,
+      "mean_interval_width_min": 519.3430586480391,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-30",
+      "orders": 1192,
+      "mae_min": 116.78055515377916,
+      "coverage_pct": 90.60402684563759,
+      "mean_interval_width_min": 540.7521863668823,
+      "city": "Yantai"
+    },
+    {
+      "date": "10-31",
+      "orders": 1222,
+      "mae_min": 123.57948334855159,
+      "coverage_pct": 90.91653027823241,
+      "mean_interval_width_min": 529.5498567742779,
+      "city": "Yantai"
+    },
+    {
+      "date": "05-12",
+      "orders": 4,
+      "mae_min": 257.37596264449917,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 798.1049979771373,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-13",
+      "orders": 9,
+      "mae_min": 112.97254543457706,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 1029.790791439188,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-14",
+      "orders": 31,
+      "mae_min": 173.70245236419902,
+      "coverage_pct": 96.7741935483871,
+      "mean_interval_width_min": 618.5268962517374,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-15",
+      "orders": 25,
+      "mae_min": 95.64301866138975,
+      "coverage_pct": 96.0,
+      "mean_interval_width_min": 518.781495019222,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-16",
+      "orders": 157,
+      "mae_min": 107.1932717875201,
+      "coverage_pct": 91.0828025477707,
+      "mean_interval_width_min": 680.4702155063852,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-17",
+      "orders": 214,
+      "mae_min": 98.79529932563628,
+      "coverage_pct": 96.26168224299066,
+      "mean_interval_width_min": 474.372004024763,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-18",
+      "orders": 80,
+      "mae_min": 114.07247772725,
+      "coverage_pct": 97.5,
+      "mean_interval_width_min": 495.8839298252333,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-19",
+      "orders": 64,
+      "mae_min": 130.0962196856157,
+      "coverage_pct": 93.75,
+      "mean_interval_width_min": 562.0627750203339,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-20",
+      "orders": 102,
+      "mae_min": 97.47013761611393,
+      "coverage_pct": 99.01960784313727,
+      "mean_interval_width_min": 565.5131131671476,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-21",
+      "orders": 73,
+      "mae_min": 126.20641161368188,
+      "coverage_pct": 97.26027397260275,
+      "mean_interval_width_min": 512.0580624019094,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-22",
+      "orders": 22,
+      "mae_min": 134.33699132179675,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 619.6763507010919,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-23",
+      "orders": 22,
+      "mae_min": 187.06244198810407,
+      "coverage_pct": 95.45454545454545,
+      "mean_interval_width_min": 748.8468022809724,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-24",
+      "orders": 101,
+      "mae_min": 79.36074205376717,
+      "coverage_pct": 97.02970297029702,
+      "mean_interval_width_min": 510.2982036275105,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-25",
+      "orders": 69,
+      "mae_min": 82.2091708875403,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 519.4061291983779,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-26",
+      "orders": 61,
+      "mae_min": 116.43731044839157,
+      "coverage_pct": 98.36065573770492,
+      "mean_interval_width_min": 547.3238291706654,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-27",
+      "orders": 98,
+      "mae_min": 103.35721059409485,
+      "coverage_pct": 96.93877551020408,
+      "mean_interval_width_min": 522.3086134741227,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-28",
+      "orders": 145,
+      "mae_min": 78.37582246552867,
+      "coverage_pct": 95.17241379310344,
+      "mean_interval_width_min": 475.7325216821528,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-29",
+      "orders": 434,
+      "mae_min": 89.25973236802639,
+      "coverage_pct": 95.6221198156682,
+      "mean_interval_width_min": 481.2626329652139,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-30",
+      "orders": 291,
+      "mae_min": 80.22713924793429,
+      "coverage_pct": 92.78350515463917,
+      "mean_interval_width_min": 510.4369890972277,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-31",
+      "orders": 176,
+      "mae_min": 93.76615317125255,
+      "coverage_pct": 92.61363636363636,
+      "mean_interval_width_min": 411.08592844859646,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-01",
+      "orders": 258,
+      "mae_min": 109.90877803082161,
+      "coverage_pct": 93.4108527131783,
+      "mean_interval_width_min": 493.76994589065356,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-02",
+      "orders": 68,
+      "mae_min": 102.38623076078294,
+      "coverage_pct": 92.64705882352942,
+      "mean_interval_width_min": 599.0312093292576,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-03",
+      "orders": 285,
+      "mae_min": 84.98080736211989,
+      "coverage_pct": 94.73684210526315,
+      "mean_interval_width_min": 604.8511587484231,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-04",
+      "orders": 269,
+      "mae_min": 91.14531131461875,
+      "coverage_pct": 91.07806691449815,
+      "mean_interval_width_min": 418.22088585672014,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-05",
+      "orders": 134,
+      "mae_min": 113.04994037785086,
+      "coverage_pct": 91.04477611940298,
+      "mean_interval_width_min": 482.0147252645835,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-06",
+      "orders": 185,
+      "mae_min": 87.43395579351046,
+      "coverage_pct": 95.67567567567568,
+      "mean_interval_width_min": 490.59534654182363,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-07",
+      "orders": 198,
+      "mae_min": 99.15325740794769,
+      "coverage_pct": 94.44444444444444,
+      "mean_interval_width_min": 512.6796584665868,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-08",
+      "orders": 279,
+      "mae_min": 92.17975160284652,
+      "coverage_pct": 91.39784946236558,
+      "mean_interval_width_min": 545.4032184032955,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-09",
+      "orders": 272,
+      "mae_min": 94.44037877640669,
+      "coverage_pct": 94.11764705882352,
+      "mean_interval_width_min": 520.3743558290861,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-10",
+      "orders": 235,
+      "mae_min": 105.99959557130644,
+      "coverage_pct": 91.06382978723404,
+      "mean_interval_width_min": 515.7510703807369,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-11",
+      "orders": 250,
+      "mae_min": 106.50508802747375,
+      "coverage_pct": 94.0,
+      "mean_interval_width_min": 481.5987486714206,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-12",
+      "orders": 242,
+      "mae_min": 91.4595344347978,
+      "coverage_pct": 96.28099173553719,
+      "mean_interval_width_min": 503.26657607164526,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-13",
+      "orders": 254,
+      "mae_min": 104.82418624783035,
+      "coverage_pct": 93.7007874015748,
+      "mean_interval_width_min": 504.3780085162661,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-14",
+      "orders": 230,
+      "mae_min": 89.92397371339753,
+      "coverage_pct": 93.47826086956522,
+      "mean_interval_width_min": 505.32195295029913,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-15",
+      "orders": 164,
+      "mae_min": 117.01553594625013,
+      "coverage_pct": 89.02439024390245,
+      "mean_interval_width_min": 551.7238152432124,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-16",
+      "orders": 93,
+      "mae_min": 112.02041862343607,
+      "coverage_pct": 83.87096774193549,
+      "mean_interval_width_min": 606.0447052199559,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-17",
+      "orders": 356,
+      "mae_min": 71.96001864582571,
+      "coverage_pct": 96.91011235955057,
+      "mean_interval_width_min": 519.5615259537828,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-18",
+      "orders": 428,
+      "mae_min": 78.13327963733053,
+      "coverage_pct": 95.56074766355141,
+      "mean_interval_width_min": 400.14267964782573,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-19",
+      "orders": 300,
+      "mae_min": 85.0434363355068,
+      "coverage_pct": 93.66666666666667,
+      "mean_interval_width_min": 436.2969781151827,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-22",
+      "orders": 8,
+      "mae_min": 122.9214932206138,
+      "coverage_pct": 87.5,
+      "mean_interval_width_min": 596.035452437284,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-23",
+      "orders": 7,
+      "mae_min": 123.72743922480724,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 1152.4724560083173,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-24",
+      "orders": 37,
+      "mae_min": 103.97015222270906,
+      "coverage_pct": 94.5945945945946,
+      "mean_interval_width_min": 632.7870287437946,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-25",
+      "orders": 30,
+      "mae_min": 96.5962637027191,
+      "coverage_pct": 96.66666666666667,
+      "mean_interval_width_min": 518.3608965775969,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-26",
+      "orders": 87,
+      "mae_min": 99.52448198932055,
+      "coverage_pct": 95.40229885057471,
+      "mean_interval_width_min": 731.9545781142798,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-27",
+      "orders": 288,
+      "mae_min": 87.24498851688904,
+      "coverage_pct": 97.22222222222221,
+      "mean_interval_width_min": 516.4482665807027,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-28",
+      "orders": 266,
+      "mae_min": 80.23647216582981,
+      "coverage_pct": 92.85714285714286,
+      "mean_interval_width_min": 423.0118073881464,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-29",
+      "orders": 259,
+      "mae_min": 85.94844507334058,
+      "coverage_pct": 93.82239382239382,
+      "mean_interval_width_min": 469.00482069561815,
+      "city": "Jilin"
+    },
+    {
+      "date": "06-30",
+      "orders": 245,
+      "mae_min": 88.06089617544144,
+      "coverage_pct": 97.55102040816327,
+      "mean_interval_width_min": 459.30086589847457,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-01",
+      "orders": 197,
+      "mae_min": 85.47829891649191,
+      "coverage_pct": 92.38578680203045,
+      "mean_interval_width_min": 534.7713954659184,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-02",
+      "orders": 219,
+      "mae_min": 84.02674957418215,
+      "coverage_pct": 93.15068493150685,
+      "mean_interval_width_min": 511.76765384186007,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-03",
+      "orders": 217,
+      "mae_min": 95.1825868666516,
+      "coverage_pct": 93.54838709677419,
+      "mean_interval_width_min": 547.077940561562,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-04",
+      "orders": 232,
+      "mae_min": 90.52779328920721,
+      "coverage_pct": 96.12068965517241,
+      "mean_interval_width_min": 518.5463386938278,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-05",
+      "orders": 198,
+      "mae_min": 90.09269079758545,
+      "coverage_pct": 95.45454545454545,
+      "mean_interval_width_min": 530.08751995469,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-06",
+      "orders": 211,
+      "mae_min": 89.1654127316396,
+      "coverage_pct": 95.73459715639811,
+      "mean_interval_width_min": 560.9657211139911,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-07",
+      "orders": 191,
+      "mae_min": 85.52262409358386,
+      "coverage_pct": 94.76439790575915,
+      "mean_interval_width_min": 482.1893957389581,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-08",
+      "orders": 183,
+      "mae_min": 81.15570934272856,
+      "coverage_pct": 94.53551912568307,
+      "mean_interval_width_min": 556.7169445260093,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-09",
+      "orders": 158,
+      "mae_min": 92.37113322527048,
+      "coverage_pct": 93.0379746835443,
+      "mean_interval_width_min": 547.1883997119091,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-10",
+      "orders": 137,
+      "mae_min": 105.56039987208825,
+      "coverage_pct": 93.43065693430657,
+      "mean_interval_width_min": 586.4415617133886,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-11",
+      "orders": 129,
+      "mae_min": 101.26974479646422,
+      "coverage_pct": 88.37209302325581,
+      "mean_interval_width_min": 581.389537666051,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-12",
+      "orders": 138,
+      "mae_min": 102.04647047556831,
+      "coverage_pct": 86.23188405797102,
+      "mean_interval_width_min": 588.7800131526992,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-13",
+      "orders": 128,
+      "mae_min": 119.4622962501288,
+      "coverage_pct": 92.96875,
+      "mean_interval_width_min": 582.7374930443086,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-14",
+      "orders": 243,
+      "mae_min": 108.39325319532972,
+      "coverage_pct": 96.70781893004116,
+      "mean_interval_width_min": 563.7274725054152,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-15",
+      "orders": 226,
+      "mae_min": 94.25927189086016,
+      "coverage_pct": 92.92035398230088,
+      "mean_interval_width_min": 556.5413129724031,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-16",
+      "orders": 218,
+      "mae_min": 99.54729632641357,
+      "coverage_pct": 93.11926605504587,
+      "mean_interval_width_min": 553.3439267033327,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-17",
+      "orders": 230,
+      "mae_min": 90.0733057609511,
+      "coverage_pct": 95.65217391304348,
+      "mean_interval_width_min": 498.2386777948125,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-18",
+      "orders": 220,
+      "mae_min": 119.21852786676423,
+      "coverage_pct": 95.0,
+      "mean_interval_width_min": 560.353497935543,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-19",
+      "orders": 218,
+      "mae_min": 93.5421518963731,
+      "coverage_pct": 93.57798165137615,
+      "mean_interval_width_min": 582.2686849028557,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-20",
+      "orders": 203,
+      "mae_min": 91.55647964925977,
+      "coverage_pct": 94.08866995073892,
+      "mean_interval_width_min": 576.2852873149895,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-21",
+      "orders": 241,
+      "mae_min": 94.58582463116875,
+      "coverage_pct": 94.6058091286307,
+      "mean_interval_width_min": 551.0973393285859,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-22",
+      "orders": 246,
+      "mae_min": 91.06764965551285,
+      "coverage_pct": 93.90243902439023,
+      "mean_interval_width_min": 542.4173150630525,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-23",
+      "orders": 231,
+      "mae_min": 100.45730372151534,
+      "coverage_pct": 90.47619047619048,
+      "mean_interval_width_min": 556.7144294455746,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-24",
+      "orders": 238,
+      "mae_min": 93.78202874690466,
+      "coverage_pct": 92.43697478991596,
+      "mean_interval_width_min": 556.9395938093047,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-25",
+      "orders": 263,
+      "mae_min": 100.84572883557868,
+      "coverage_pct": 93.15589353612167,
+      "mean_interval_width_min": 539.4587928349654,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-26",
+      "orders": 265,
+      "mae_min": 88.84547974189584,
+      "coverage_pct": 92.83018867924528,
+      "mean_interval_width_min": 532.8276966552452,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-27",
+      "orders": 343,
+      "mae_min": 117.51418855992763,
+      "coverage_pct": 96.20991253644316,
+      "mean_interval_width_min": 509.5466982156285,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-28",
+      "orders": 230,
+      "mae_min": 105.70597939723434,
+      "coverage_pct": 91.73913043478261,
+      "mean_interval_width_min": 635.0069624454862,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-29",
+      "orders": 219,
+      "mae_min": 93.85833222499842,
+      "coverage_pct": 93.60730593607306,
+      "mean_interval_width_min": 577.5875512819996,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-30",
+      "orders": 276,
+      "mae_min": 90.58552210925343,
+      "coverage_pct": 97.10144927536231,
+      "mean_interval_width_min": 643.8807585214918,
+      "city": "Jilin"
+    },
+    {
+      "date": "07-31",
+      "orders": 238,
+      "mae_min": 84.31381247476601,
+      "coverage_pct": 97.89915966386555,
+      "mean_interval_width_min": 505.24979388136774,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-01",
+      "orders": 239,
+      "mae_min": 94.76255335760821,
+      "coverage_pct": 95.81589958158996,
+      "mean_interval_width_min": 529.0794671212702,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-02",
+      "orders": 222,
+      "mae_min": 84.12292944444484,
+      "coverage_pct": 95.94594594594594,
+      "mean_interval_width_min": 519.0640110495308,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-03",
+      "orders": 282,
+      "mae_min": 100.27041618619683,
+      "coverage_pct": 97.51773049645391,
+      "mean_interval_width_min": 534.3288031826272,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-04",
+      "orders": 231,
+      "mae_min": 94.87505053010247,
+      "coverage_pct": 96.1038961038961,
+      "mean_interval_width_min": 523.0196629055005,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-05",
+      "orders": 166,
+      "mae_min": 75.3215726294575,
+      "coverage_pct": 95.78313253012048,
+      "mean_interval_width_min": 521.6460296647253,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-06",
+      "orders": 184,
+      "mae_min": 118.51525627237243,
+      "coverage_pct": 97.28260869565217,
+      "mean_interval_width_min": 561.150556816527,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-07",
+      "orders": 180,
+      "mae_min": 91.2360313893021,
+      "coverage_pct": 97.22222222222221,
+      "mean_interval_width_min": 522.0253385821338,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-08",
+      "orders": 291,
+      "mae_min": 125.3429944242716,
+      "coverage_pct": 94.84536082474226,
+      "mean_interval_width_min": 491.0437772689631,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-09",
+      "orders": 245,
+      "mae_min": 102.7185225193639,
+      "coverage_pct": 95.51020408163265,
+      "mean_interval_width_min": 528.3787348536641,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-10",
+      "orders": 383,
+      "mae_min": 80.06908053551732,
+      "coverage_pct": 94.7780678851175,
+      "mean_interval_width_min": 512.2138206368255,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-11",
+      "orders": 381,
+      "mae_min": 110.02118334387325,
+      "coverage_pct": 93.7007874015748,
+      "mean_interval_width_min": 450.06315632605595,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-12",
+      "orders": 361,
+      "mae_min": 99.96069765000499,
+      "coverage_pct": 94.45983379501385,
+      "mean_interval_width_min": 490.8202224449447,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-13",
+      "orders": 336,
+      "mae_min": 116.24028259450915,
+      "coverage_pct": 93.75,
+      "mean_interval_width_min": 517.5768026218383,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-14",
+      "orders": 312,
+      "mae_min": 102.83422054399657,
+      "coverage_pct": 91.66666666666666,
+      "mean_interval_width_min": 529.6472657176084,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-15",
+      "orders": 228,
+      "mae_min": 91.53591612020037,
+      "coverage_pct": 92.10526315789474,
+      "mean_interval_width_min": 527.027709314592,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-16",
+      "orders": 283,
+      "mae_min": 114.29605780404292,
+      "coverage_pct": 93.28621908127208,
+      "mean_interval_width_min": 513.5469695847343,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-17",
+      "orders": 210,
+      "mae_min": 93.92729113292022,
+      "coverage_pct": 91.9047619047619,
+      "mean_interval_width_min": 576.6780701605804,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-18",
+      "orders": 215,
+      "mae_min": 97.4610315915082,
+      "coverage_pct": 96.74418604651163,
+      "mean_interval_width_min": 567.4342100644781,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-19",
+      "orders": 266,
+      "mae_min": 108.59183411433563,
+      "coverage_pct": 96.61654135338345,
+      "mean_interval_width_min": 527.4611516786017,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-20",
+      "orders": 269,
+      "mae_min": 93.9239566670371,
+      "coverage_pct": 95.91078066914498,
+      "mean_interval_width_min": 540.2974942382306,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-21",
+      "orders": 273,
+      "mae_min": 94.02257495060816,
+      "coverage_pct": 94.87179487179486,
+      "mean_interval_width_min": 502.9623436436382,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-22",
+      "orders": 287,
+      "mae_min": 107.34144054596457,
+      "coverage_pct": 94.42508710801394,
+      "mean_interval_width_min": 519.4191290089423,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-23",
+      "orders": 250,
+      "mae_min": 93.65146898314624,
+      "coverage_pct": 94.0,
+      "mean_interval_width_min": 521.5857020003024,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-24",
+      "orders": 281,
+      "mae_min": 98.66632103912144,
+      "coverage_pct": 94.66192170818505,
+      "mean_interval_width_min": 535.751315801489,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-25",
+      "orders": 255,
+      "mae_min": 105.37805199995131,
+      "coverage_pct": 94.11764705882352,
+      "mean_interval_width_min": 527.8404592640861,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-26",
+      "orders": 269,
+      "mae_min": 107.32903135576744,
+      "coverage_pct": 96.6542750929368,
+      "mean_interval_width_min": 538.0386505414787,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-27",
+      "orders": 302,
+      "mae_min": 103.04753701180269,
+      "coverage_pct": 94.70198675496688,
+      "mean_interval_width_min": 544.9920585288238,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-28",
+      "orders": 273,
+      "mae_min": 111.0345956667578,
+      "coverage_pct": 94.13919413919413,
+      "mean_interval_width_min": 545.8634109112764,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-29",
+      "orders": 278,
+      "mae_min": 95.73445897914186,
+      "coverage_pct": 95.68345323741008,
+      "mean_interval_width_min": 525.6770893848076,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-30",
+      "orders": 272,
+      "mae_min": 95.56335060464144,
+      "coverage_pct": 95.22058823529412,
+      "mean_interval_width_min": 529.0614737737071,
+      "city": "Jilin"
+    },
+    {
+      "date": "08-31",
+      "orders": 313,
+      "mae_min": 113.07713943550655,
+      "coverage_pct": 94.24920127795528,
+      "mean_interval_width_min": 505.84282661088434,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-01",
+      "orders": 283,
+      "mae_min": 105.64410317772864,
+      "coverage_pct": 94.69964664310953,
+      "mean_interval_width_min": 591.8917913324889,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-02",
+      "orders": 321,
+      "mae_min": 96.77866499245073,
+      "coverage_pct": 93.45794392523365,
+      "mean_interval_width_min": 512.2500183566426,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-03",
+      "orders": 234,
+      "mae_min": 105.77911303278185,
+      "coverage_pct": 91.88034188034187,
+      "mean_interval_width_min": 498.7854888946479,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-04",
+      "orders": 224,
+      "mae_min": 104.04733563250174,
+      "coverage_pct": 97.32142857142857,
+      "mean_interval_width_min": 518.2092571005635,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-05",
+      "orders": 234,
+      "mae_min": 106.48097862023158,
+      "coverage_pct": 95.2991452991453,
+      "mean_interval_width_min": 557.530818442549,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-06",
+      "orders": 298,
+      "mae_min": 105.48534587817693,
+      "coverage_pct": 97.6510067114094,
+      "mean_interval_width_min": 560.3676150512301,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-07",
+      "orders": 229,
+      "mae_min": 100.05182230885168,
+      "coverage_pct": 94.75982532751091,
+      "mean_interval_width_min": 555.7285096758426,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-08",
+      "orders": 233,
+      "mae_min": 88.27108868322576,
+      "coverage_pct": 96.13733905579399,
+      "mean_interval_width_min": 505.9516803686361,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-09",
+      "orders": 284,
+      "mae_min": 109.87118766477025,
+      "coverage_pct": 95.77464788732394,
+      "mean_interval_width_min": 522.5417676067223,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-10",
+      "orders": 210,
+      "mae_min": 86.67864330966475,
+      "coverage_pct": 96.19047619047619,
+      "mean_interval_width_min": 581.9484098517491,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-11",
+      "orders": 277,
+      "mae_min": 117.80625295132047,
+      "coverage_pct": 95.66787003610109,
+      "mean_interval_width_min": 512.2652397239245,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-12",
+      "orders": 231,
+      "mae_min": 109.42419145572931,
+      "coverage_pct": 94.8051948051948,
+      "mean_interval_width_min": 563.0770427264009,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-13",
+      "orders": 213,
+      "mae_min": 103.19470585361965,
+      "coverage_pct": 92.01877934272301,
+      "mean_interval_width_min": 570.9446517896034,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-14",
+      "orders": 268,
+      "mae_min": 97.1870764676341,
+      "coverage_pct": 96.64179104477611,
+      "mean_interval_width_min": 545.9794709888462,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-15",
+      "orders": 244,
+      "mae_min": 74.95756725649257,
+      "coverage_pct": 92.62295081967213,
+      "mean_interval_width_min": 498.79559596667264,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-16",
+      "orders": 243,
+      "mae_min": 81.15375290964974,
+      "coverage_pct": 93.00411522633745,
+      "mean_interval_width_min": 522.3516239093077,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-17",
+      "orders": 252,
+      "mae_min": 90.33372679157672,
+      "coverage_pct": 92.06349206349206,
+      "mean_interval_width_min": 522.8653374754437,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-18",
+      "orders": 231,
+      "mae_min": 77.93818320103935,
+      "coverage_pct": 94.37229437229438,
+      "mean_interval_width_min": 525.5760118690988,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-19",
+      "orders": 224,
+      "mae_min": 88.08688765858474,
+      "coverage_pct": 95.08928571428571,
+      "mean_interval_width_min": 540.1874374355472,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-20",
+      "orders": 214,
+      "mae_min": 81.44588906514515,
+      "coverage_pct": 92.05607476635514,
+      "mean_interval_width_min": 526.4038639570574,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-21",
+      "orders": 278,
+      "mae_min": 84.71386268849614,
+      "coverage_pct": 94.96402877697841,
+      "mean_interval_width_min": 509.4263717111033,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-22",
+      "orders": 252,
+      "mae_min": 87.05487758845707,
+      "coverage_pct": 93.65079365079364,
+      "mean_interval_width_min": 525.2040170799602,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-23",
+      "orders": 244,
+      "mae_min": 78.3508463567007,
+      "coverage_pct": 96.72131147540983,
+      "mean_interval_width_min": 513.4922456581302,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-24",
+      "orders": 275,
+      "mae_min": 85.19229200740423,
+      "coverage_pct": 97.45454545454545,
+      "mean_interval_width_min": 512.5627218149252,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-25",
+      "orders": 244,
+      "mae_min": 92.36078802420043,
+      "coverage_pct": 93.85245901639344,
+      "mean_interval_width_min": 620.3222746648727,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-26",
+      "orders": 192,
+      "mae_min": 79.95980999458754,
+      "coverage_pct": 94.27083333333334,
+      "mean_interval_width_min": 552.7017286267011,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-27",
+      "orders": 252,
+      "mae_min": 84.16777507060957,
+      "coverage_pct": 97.22222222222221,
+      "mean_interval_width_min": 588.1414967063928,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-28",
+      "orders": 261,
+      "mae_min": 93.38551252768015,
+      "coverage_pct": 92.72030651340997,
+      "mean_interval_width_min": 574.7310285324453,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-29",
+      "orders": 231,
+      "mae_min": 89.5909014656617,
+      "coverage_pct": 91.77489177489177,
+      "mean_interval_width_min": 566.2263048867652,
+      "city": "Jilin"
+    },
+    {
+      "date": "09-30",
+      "orders": 222,
+      "mae_min": 88.21078405904295,
+      "coverage_pct": 97.2972972972973,
+      "mean_interval_width_min": 517.146687883454,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-01",
+      "orders": 237,
+      "mae_min": 89.08350811646858,
+      "coverage_pct": 92.40506329113924,
+      "mean_interval_width_min": 616.4102395023151,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-02",
+      "orders": 155,
+      "mae_min": 111.63223614663139,
+      "coverage_pct": 96.12903225806451,
+      "mean_interval_width_min": 614.5843941583587,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-03",
+      "orders": 34,
+      "mae_min": 160.51508230710476,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 568.9479533402252,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-04",
+      "orders": 49,
+      "mae_min": 152.07870041914663,
+      "coverage_pct": 97.95918367346938,
+      "mean_interval_width_min": 839.6880709373349,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-05",
+      "orders": 67,
+      "mae_min": 146.5706637418451,
+      "coverage_pct": 98.50746268656717,
+      "mean_interval_width_min": 808.0204320396333,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-06",
+      "orders": 55,
+      "mae_min": 149.20957331054277,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 785.883093639881,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-07",
+      "orders": 60,
+      "mae_min": 161.55254021360736,
+      "coverage_pct": 98.33333333333333,
+      "mean_interval_width_min": 847.1710123896536,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-08",
+      "orders": 50,
+      "mae_min": 143.37445034650978,
+      "coverage_pct": 92.0,
+      "mean_interval_width_min": 754.652401604039,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-10",
+      "orders": 56,
+      "mae_min": 222.7642180865878,
+      "coverage_pct": 89.28571428571429,
+      "mean_interval_width_min": 604.6005202945606,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-11",
+      "orders": 35,
+      "mae_min": 188.42242975832477,
+      "coverage_pct": 97.14285714285714,
+      "mean_interval_width_min": 829.5732564069181,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-12",
+      "orders": 57,
+      "mae_min": 140.86496563709198,
+      "coverage_pct": 96.49122807017544,
+      "mean_interval_width_min": 724.328706545363,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-13",
+      "orders": 39,
+      "mae_min": 137.85586093429896,
+      "coverage_pct": 94.87179487179486,
+      "mean_interval_width_min": 613.3593398389254,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-14",
+      "orders": 49,
+      "mae_min": 114.5001225461821,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 626.8410164129261,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-15",
+      "orders": 38,
+      "mae_min": 135.6605025443595,
+      "coverage_pct": 94.73684210526315,
+      "mean_interval_width_min": 816.5108201670415,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-16",
+      "orders": 28,
+      "mae_min": 132.49293879186106,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 715.1062739124721,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-17",
+      "orders": 52,
+      "mae_min": 171.39698295545634,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 809.7160603313108,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-18",
+      "orders": 6,
+      "mae_min": 257.03305383009223,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 902.4732379634767,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-19",
+      "orders": 6,
+      "mae_min": 278.71860824797017,
+      "coverage_pct": 83.33333333333334,
+      "mean_interval_width_min": 1504.8071235535201,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-20",
+      "orders": 1,
+      "mae_min": 154.86021487496095,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 743.5617420113473,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-21",
+      "orders": 11,
+      "mae_min": 280.03588590924306,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 773.0963425706534,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-22",
+      "orders": 2,
+      "mae_min": 118.44347354886554,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 665.2599888050136,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-26",
+      "orders": 1,
+      "mae_min": 104.62040223419393,
+      "coverage_pct": 100.0,
+      "mean_interval_width_min": 785.3232853504846,
+      "city": "Jilin"
+    },
+    {
+      "date": "10-28",
+      "orders": 1,
+      "mae_min": 560.3246931499797,
+      "coverage_pct": 0.0,
+      "mean_interval_width_min": 605.9350485656022,
+      "city": "Jilin"
+    },
+    {
+      "date": "05-01",
+      "orders": 466,
+      "mae_min": 101.96848633414535,
+      "coverage_pct": 93.56223175965665,
+      "mean_interval_width_min": 619.1222998218284,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-02",
+      "orders": 552,
+      "mae_min": 100.90785381155835,
+      "coverage_pct": 91.84782608695652,
+      "mean_interval_width_min": 619.0553186615806,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-03",
+      "orders": 647,
+      "mae_min": 106.53061758050853,
+      "coverage_pct": 93.35394126738794,
+      "mean_interval_width_min": 576.7703327181614,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-04",
+      "orders": 703,
+      "mae_min": 136.8317080125915,
+      "coverage_pct": 90.46941678520626,
+      "mean_interval_width_min": 575.198421276936,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-05",
+      "orders": 560,
+      "mae_min": 101.25480027777199,
+      "coverage_pct": 92.5,
+      "mean_interval_width_min": 566.3479356973966,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-06",
+      "orders": 691,
+      "mae_min": 105.68910051757146,
+      "coverage_pct": 90.30390738060781,
+      "mean_interval_width_min": 587.6214172325239,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-07",
+      "orders": 656,
+      "mae_min": 116.39249134436294,
+      "coverage_pct": 90.09146341463415,
+      "mean_interval_width_min": 570.1896029062932,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-08",
+      "orders": 472,
+      "mae_min": 111.89371820120596,
+      "coverage_pct": 89.40677966101694,
+      "mean_interval_width_min": 618.550057789237,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-09",
+      "orders": 519,
+      "mae_min": 112.2340639779586,
+      "coverage_pct": 90.94412331406551,
+      "mean_interval_width_min": 598.7914322757279,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-10",
+      "orders": 607,
+      "mae_min": 106.65181543732558,
+      "coverage_pct": 92.42174629324546,
+      "mean_interval_width_min": 585.9053910208579,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-11",
+      "orders": 542,
+      "mae_min": 127.09484593516466,
+      "coverage_pct": 89.48339483394834,
+      "mean_interval_width_min": 605.937573459761,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-12",
+      "orders": 484,
+      "mae_min": 129.0104114101413,
+      "coverage_pct": 90.28925619834712,
+      "mean_interval_width_min": 589.8478870152549,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-13",
+      "orders": 438,
+      "mae_min": 88.96939144854638,
+      "coverage_pct": 92.69406392694064,
+      "mean_interval_width_min": 569.8173086630356,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-14",
+      "orders": 467,
+      "mae_min": 116.03896158820966,
+      "coverage_pct": 92.93361884368309,
+      "mean_interval_width_min": 558.4536716788809,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-15",
+      "orders": 466,
+      "mae_min": 117.1651663270838,
+      "coverage_pct": 93.13304721030042,
+      "mean_interval_width_min": 575.5463064039237,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-16",
+      "orders": 491,
+      "mae_min": 125.114298484387,
+      "coverage_pct": 90.83503054989816,
+      "mean_interval_width_min": 629.1274928523621,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-17",
+      "orders": 495,
+      "mae_min": 148.64332694586847,
+      "coverage_pct": 89.6969696969697,
+      "mean_interval_width_min": 605.3662058117036,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-18",
+      "orders": 627,
+      "mae_min": 113.3050751843566,
+      "coverage_pct": 94.09888357256779,
+      "mean_interval_width_min": 649.039155175146,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-19",
+      "orders": 685,
+      "mae_min": 115.20011186773444,
+      "coverage_pct": 93.86861313868613,
+      "mean_interval_width_min": 589.3349493551651,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-20",
+      "orders": 675,
+      "mae_min": 114.05659870239718,
+      "coverage_pct": 91.4074074074074,
+      "mean_interval_width_min": 567.4007681860512,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-21",
+      "orders": 764,
+      "mae_min": 110.51526986902333,
+      "coverage_pct": 90.44502617801047,
+      "mean_interval_width_min": 599.473247285678,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-22",
+      "orders": 820,
+      "mae_min": 110.4492372928082,
+      "coverage_pct": 93.04878048780488,
+      "mean_interval_width_min": 565.3062147344359,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-23",
+      "orders": 861,
+      "mae_min": 95.07552776871826,
+      "coverage_pct": 91.869918699187,
+      "mean_interval_width_min": 543.7921046860204,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-24",
+      "orders": 728,
+      "mae_min": 111.50515164063911,
+      "coverage_pct": 91.48351648351648,
+      "mean_interval_width_min": 529.1800744783521,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-25",
+      "orders": 669,
+      "mae_min": 108.67458668477366,
+      "coverage_pct": 93.72197309417041,
+      "mean_interval_width_min": 554.4739824149193,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-26",
+      "orders": 837,
+      "mae_min": 103.80748175185046,
+      "coverage_pct": 91.75627240143369,
+      "mean_interval_width_min": 578.5405315674597,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-27",
+      "orders": 983,
+      "mae_min": 98.92947349334389,
+      "coverage_pct": 94.3031536113937,
+      "mean_interval_width_min": 551.8790696492338,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-28",
+      "orders": 891,
+      "mae_min": 99.85094615643861,
+      "coverage_pct": 91.24579124579124,
+      "mean_interval_width_min": 540.6633325114275,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-29",
+      "orders": 1039,
+      "mae_min": 97.00811481164966,
+      "coverage_pct": 92.49278152069297,
+      "mean_interval_width_min": 502.96866369204474,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-30",
+      "orders": 1006,
+      "mae_min": 84.36790663186164,
+      "coverage_pct": 94.1351888667992,
+      "mean_interval_width_min": 533.9551496982942,
+      "city": "Shanghai"
+    },
+    {
+      "date": "05-31",
+      "orders": 1075,
+      "mae_min": 96.66656286836104,
+      "coverage_pct": 92.55813953488372,
+      "mean_interval_width_min": 543.3077944458078,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-01",
+      "orders": 2072,
+      "mae_min": 79.56902812900351,
+      "coverage_pct": 93.3880308880309,
+      "mean_interval_width_min": 533.2601581980446,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-02",
+      "orders": 3451,
+      "mae_min": 77.41738260978465,
+      "coverage_pct": 92.958562735439,
+      "mean_interval_width_min": 480.9636965091498,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-03",
+      "orders": 4157,
+      "mae_min": 70.34661737450939,
+      "coverage_pct": 92.59081068077941,
+      "mean_interval_width_min": 464.8291641151774,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-04",
+      "orders": 4655,
+      "mae_min": 62.299678714490916,
+      "coverage_pct": 93.49087003222341,
+      "mean_interval_width_min": 429.05464617260634,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-05",
+      "orders": 4609,
+      "mae_min": 78.93799845934474,
+      "coverage_pct": 93.16554567151226,
+      "mean_interval_width_min": 395.54411963540616,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-06",
+      "orders": 5740,
+      "mae_min": 65.12408580330322,
+      "coverage_pct": 92.4390243902439,
+      "mean_interval_width_min": 401.3852328749101,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-07",
+      "orders": 6417,
+      "mae_min": 77.93625515957778,
+      "coverage_pct": 91.66277076515506,
+      "mean_interval_width_min": 398.73881742340313,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-08",
+      "orders": 6444,
+      "mae_min": 63.30976014689882,
+      "coverage_pct": 91.82184978274364,
+      "mean_interval_width_min": 410.10337982181693,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-09",
+      "orders": 6380,
+      "mae_min": 85.23493384776418,
+      "coverage_pct": 91.12852664576803,
+      "mean_interval_width_min": 391.89283118010445,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-10",
+      "orders": 6115,
+      "mae_min": 69.53658664578293,
+      "coverage_pct": 91.65985282093213,
+      "mean_interval_width_min": 403.18520964262893,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-11",
+      "orders": 5632,
+      "mae_min": 69.69645841107543,
+      "coverage_pct": 92.41832386363636,
+      "mean_interval_width_min": 403.53647980198417,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-12",
+      "orders": 6186,
+      "mae_min": 66.84714171087607,
+      "coverage_pct": 92.91949563530552,
+      "mean_interval_width_min": 403.57127469100317,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-13",
+      "orders": 6354,
+      "mae_min": 64.99413069723045,
+      "coverage_pct": 92.14667925716084,
+      "mean_interval_width_min": 406.02130575588694,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-14",
+      "orders": 6768,
+      "mae_min": 63.49954252927476,
+      "coverage_pct": 92.03605200945626,
+      "mean_interval_width_min": 418.2547817182442,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-15",
+      "orders": 6518,
+      "mae_min": 72.15758864018414,
+      "coverage_pct": 92.23688247928813,
+      "mean_interval_width_min": 427.7797757773142,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-16",
+      "orders": 7006,
+      "mae_min": 65.10368107045264,
+      "coverage_pct": 91.07907507850413,
+      "mean_interval_width_min": 418.40142265875585,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-17",
+      "orders": 9679,
+      "mae_min": 66.10756450820352,
+      "coverage_pct": 91.40407066845748,
+      "mean_interval_width_min": 422.77089183268265,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-18",
+      "orders": 9178,
+      "mae_min": 64.08141392589485,
+      "coverage_pct": 90.76051427326215,
+      "mean_interval_width_min": 385.0159532298908,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-19",
+      "orders": 8789,
+      "mae_min": 69.48661173728571,
+      "coverage_pct": 90.77255660484697,
+      "mean_interval_width_min": 386.75161830930443,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-20",
+      "orders": 8131,
+      "mae_min": 63.25288560302047,
+      "coverage_pct": 92.01820194318043,
+      "mean_interval_width_min": 389.8283946000503,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-21",
+      "orders": 8616,
+      "mae_min": 70.49729162034814,
+      "coverage_pct": 91.48096564531104,
+      "mean_interval_width_min": 411.0354354263605,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-22",
+      "orders": 7313,
+      "mae_min": 76.92159605560215,
+      "coverage_pct": 90.51005059483113,
+      "mean_interval_width_min": 407.25032635611416,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-23",
+      "orders": 5367,
+      "mae_min": 78.05946051387845,
+      "coverage_pct": 91.57816284702814,
+      "mean_interval_width_min": 422.43429816525696,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-24",
+      "orders": 4619,
+      "mae_min": 68.57086173290791,
+      "coverage_pct": 92.07620697120589,
+      "mean_interval_width_min": 403.2733727800247,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-25",
+      "orders": 5234,
+      "mae_min": 74.88842675111206,
+      "coverage_pct": 92.281238058846,
+      "mean_interval_width_min": 436.6635923754741,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-26",
+      "orders": 5479,
+      "mae_min": 74.19124682844873,
+      "coverage_pct": 92.31611607957656,
+      "mean_interval_width_min": 415.83412950809543,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-27",
+      "orders": 6447,
+      "mae_min": 79.10948586376938,
+      "coverage_pct": 92.78734295020939,
+      "mean_interval_width_min": 405.1396793498582,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-28",
+      "orders": 5948,
+      "mae_min": 77.97709255318262,
+      "coverage_pct": 92.24949562878278,
+      "mean_interval_width_min": 421.87865716074026,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-29",
+      "orders": 6058,
+      "mae_min": 72.72701364892787,
+      "coverage_pct": 92.52228458237042,
+      "mean_interval_width_min": 414.1029425887769,
+      "city": "Shanghai"
+    },
+    {
+      "date": "06-30",
+      "orders": 3776,
+      "mae_min": 64.65098127435304,
+      "coverage_pct": 89.59216101694916,
+      "mean_interval_width_min": 395.74020713597474,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-01",
+      "orders": 7378,
+      "mae_min": 68.72325753589202,
+      "coverage_pct": 93.94144754676064,
+      "mean_interval_width_min": 422.14181032443963,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-02",
+      "orders": 6737,
+      "mae_min": 68.55137444295856,
+      "coverage_pct": 92.22205729553214,
+      "mean_interval_width_min": 398.08786115067056,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-03",
+      "orders": 7715,
+      "mae_min": 63.13234659617718,
+      "coverage_pct": 93.85612443292288,
+      "mean_interval_width_min": 414.6441954787154,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-04",
+      "orders": 8143,
+      "mae_min": 67.51059119666107,
+      "coverage_pct": 93.1106471816284,
+      "mean_interval_width_min": 391.74216876987856,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-05",
+      "orders": 7636,
+      "mae_min": 67.80106557600011,
+      "coverage_pct": 92.6270298585647,
+      "mean_interval_width_min": 399.12371478099664,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-06",
+      "orders": 7772,
+      "mae_min": 68.50813770281532,
+      "coverage_pct": 91.98404529078744,
+      "mean_interval_width_min": 390.5654770140327,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-07",
+      "orders": 8225,
+      "mae_min": 66.34761968095641,
+      "coverage_pct": 93.25227963525836,
+      "mean_interval_width_min": 414.0025906650513,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-08",
+      "orders": 8253,
+      "mae_min": 63.035265652070436,
+      "coverage_pct": 92.9237852901975,
+      "mean_interval_width_min": 385.65959924444024,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-09",
+      "orders": 7695,
+      "mae_min": 65.45810540911025,
+      "coverage_pct": 92.46263807667316,
+      "mean_interval_width_min": 394.5773985534851,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-10",
+      "orders": 8114,
+      "mae_min": 61.93682629837549,
+      "coverage_pct": 93.12299728863692,
+      "mean_interval_width_min": 386.3182328811536,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-11",
+      "orders": 8911,
+      "mae_min": 61.934156772429354,
+      "coverage_pct": 92.79542138929413,
+      "mean_interval_width_min": 392.9871436065049,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-12",
+      "orders": 9644,
+      "mae_min": 65.39998066729461,
+      "coverage_pct": 92.10908336789714,
+      "mean_interval_width_min": 380.5551982309807,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-13",
+      "orders": 9382,
+      "mae_min": 61.666475604542356,
+      "coverage_pct": 92.21914303986357,
+      "mean_interval_width_min": 369.6129155219308,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-14",
+      "orders": 10248,
+      "mae_min": 61.27302045536258,
+      "coverage_pct": 92.02771272443404,
+      "mean_interval_width_min": 356.8697498174008,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-15",
+      "orders": 9784,
+      "mae_min": 63.6197604488321,
+      "coverage_pct": 91.68029435813573,
+      "mean_interval_width_min": 367.917961855581,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-16",
+      "orders": 9658,
+      "mae_min": 60.2553384628258,
+      "coverage_pct": 92.09981362600954,
+      "mean_interval_width_min": 363.7058960651868,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-17",
+      "orders": 8387,
+      "mae_min": 66.56865573949837,
+      "coverage_pct": 92.16644807440085,
+      "mean_interval_width_min": 381.9157639856969,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-18",
+      "orders": 8410,
+      "mae_min": 75.13114473966273,
+      "coverage_pct": 92.22354340071344,
+      "mean_interval_width_min": 393.61099819491307,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-19",
+      "orders": 7399,
+      "mae_min": 71.49083169638237,
+      "coverage_pct": 91.72861197459116,
+      "mean_interval_width_min": 407.4841208712474,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-20",
+      "orders": 7281,
+      "mae_min": 76.79424962499064,
+      "coverage_pct": 91.70443620381815,
+      "mean_interval_width_min": 421.2087287318579,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-21",
+      "orders": 7713,
+      "mae_min": 75.70675318546336,
+      "coverage_pct": 91.7671463762479,
+      "mean_interval_width_min": 428.1894648481241,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-22",
+      "orders": 7730,
+      "mae_min": 70.44591182358768,
+      "coverage_pct": 91.79818887451488,
+      "mean_interval_width_min": 425.057867230588,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-23",
+      "orders": 7957,
+      "mae_min": 69.3792124947307,
+      "coverage_pct": 92.01960537891165,
+      "mean_interval_width_min": 410.34922630778306,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-24",
+      "orders": 8831,
+      "mae_min": 67.81520087808725,
+      "coverage_pct": 92.42441399614992,
+      "mean_interval_width_min": 420.350070614429,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-25",
+      "orders": 9047,
+      "mae_min": 67.98384024141738,
+      "coverage_pct": 92.03050735050293,
+      "mean_interval_width_min": 403.4866314574132,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-26",
+      "orders": 9085,
+      "mae_min": 69.75397554349381,
+      "coverage_pct": 92.27297743533298,
+      "mean_interval_width_min": 410.48054315001843,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-27",
+      "orders": 8931,
+      "mae_min": 69.60391785645089,
+      "coverage_pct": 91.46792072556265,
+      "mean_interval_width_min": 404.45768426207223,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-28",
+      "orders": 8631,
+      "mae_min": 68.93490939797113,
+      "coverage_pct": 91.19453134051673,
+      "mean_interval_width_min": 407.17568290666014,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-29",
+      "orders": 8741,
+      "mae_min": 71.26568265517345,
+      "coverage_pct": 91.04221484955954,
+      "mean_interval_width_min": 425.95981489472126,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-30",
+      "orders": 8545,
+      "mae_min": 62.72899221491756,
+      "coverage_pct": 91.7612638970158,
+      "mean_interval_width_min": 391.45106384904074,
+      "city": "Shanghai"
+    },
+    {
+      "date": "07-31",
+      "orders": 8295,
+      "mae_min": 68.2395980371794,
+      "coverage_pct": 91.34418324291742,
+      "mean_interval_width_min": 401.99291786648195,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-01",
+      "orders": 7760,
+      "mae_min": 55.80220735202733,
+      "coverage_pct": 91.9201030927835,
+      "mean_interval_width_min": 401.4766260066339,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-02",
+      "orders": 9183,
+      "mae_min": 52.16950626169645,
+      "coverage_pct": 93.87999564412502,
+      "mean_interval_width_min": 401.30317857304453,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-03",
+      "orders": 9393,
+      "mae_min": 53.79389665024532,
+      "coverage_pct": 93.75066538911956,
+      "mean_interval_width_min": 372.97587796109207,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-04",
+      "orders": 9039,
+      "mae_min": 55.10281233383851,
+      "coverage_pct": 93.09658148025224,
+      "mean_interval_width_min": 385.94826874967123,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-05",
+      "orders": 8113,
+      "mae_min": 56.35877636155266,
+      "coverage_pct": 92.17305558979416,
+      "mean_interval_width_min": 395.22845198254686,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-06",
+      "orders": 8954,
+      "mae_min": 56.459837896449805,
+      "coverage_pct": 92.79651552378824,
+      "mean_interval_width_min": 399.0113306140543,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-07",
+      "orders": 9289,
+      "mae_min": 55.65834231425169,
+      "coverage_pct": 92.86252556787599,
+      "mean_interval_width_min": 389.9646804922749,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-08",
+      "orders": 9229,
+      "mae_min": 65.02688154838418,
+      "coverage_pct": 91.41835518474373,
+      "mean_interval_width_min": 406.29864529569136,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-09",
+      "orders": 9736,
+      "mae_min": 62.44448122744924,
+      "coverage_pct": 90.93056696795398,
+      "mean_interval_width_min": 396.5931637849383,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-10",
+      "orders": 13126,
+      "mae_min": 57.38191783687161,
+      "coverage_pct": 92.6405607191833,
+      "mean_interval_width_min": 394.1944865987716,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-11",
+      "orders": 12795,
+      "mae_min": 60.46610764177652,
+      "coverage_pct": 91.96561156701837,
+      "mean_interval_width_min": 369.7791863883161,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-12",
+      "orders": 11312,
+      "mae_min": 62.43061317938316,
+      "coverage_pct": 91.93776520509194,
+      "mean_interval_width_min": 368.8693130571857,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-13",
+      "orders": 11319,
+      "mae_min": 59.506410654266055,
+      "coverage_pct": 91.9427511264246,
+      "mean_interval_width_min": 379.0398885203196,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-14",
+      "orders": 10563,
+      "mae_min": 62.998415321873495,
+      "coverage_pct": 91.57436334374705,
+      "mean_interval_width_min": 385.180797733536,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-15",
+      "orders": 10186,
+      "mae_min": 62.15590656955288,
+      "coverage_pct": 91.99882191242882,
+      "mean_interval_width_min": 386.4127002207189,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-16",
+      "orders": 10270,
+      "mae_min": 61.179909768957266,
+      "coverage_pct": 92.51217137293087,
+      "mean_interval_width_min": 385.7899282788171,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-17",
+      "orders": 9865,
+      "mae_min": 64.2748572462515,
+      "coverage_pct": 91.77901672579829,
+      "mean_interval_width_min": 405.4750303819722,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-18",
+      "orders": 9942,
+      "mae_min": 66.5074878630088,
+      "coverage_pct": 90.65580366123517,
+      "mean_interval_width_min": 409.3846191180794,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-19",
+      "orders": 9958,
+      "mae_min": 65.39956056980044,
+      "coverage_pct": 90.75115485037156,
+      "mean_interval_width_min": 415.7433997715811,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-20",
+      "orders": 9880,
+      "mae_min": 63.4011866349841,
+      "coverage_pct": 91.23481781376518,
+      "mean_interval_width_min": 396.35319785136903,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-21",
+      "orders": 10594,
+      "mae_min": 60.014549088796855,
+      "coverage_pct": 92.18425523881443,
+      "mean_interval_width_min": 408.96613750256347,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-22",
+      "orders": 10476,
+      "mae_min": 61.04043839478007,
+      "coverage_pct": 91.60939289805269,
+      "mean_interval_width_min": 391.2874794680443,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-23",
+      "orders": 10845,
+      "mae_min": 65.39507400652573,
+      "coverage_pct": 91.93176579068695,
+      "mean_interval_width_min": 391.1242149803205,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-24",
+      "orders": 10801,
+      "mae_min": 68.95851468114496,
+      "coverage_pct": 90.99157485418017,
+      "mean_interval_width_min": 414.7612776951092,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-25",
+      "orders": 10046,
+      "mae_min": 69.36067218832471,
+      "coverage_pct": 90.57336253235118,
+      "mean_interval_width_min": 411.2074883362974,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-26",
+      "orders": 10099,
+      "mae_min": 68.99181782790413,
+      "coverage_pct": 90.72185364887613,
+      "mean_interval_width_min": 423.7907868148404,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-27",
+      "orders": 10437,
+      "mae_min": 65.94853610631723,
+      "coverage_pct": 92.4499377215675,
+      "mean_interval_width_min": 424.4633065835922,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-28",
+      "orders": 10708,
+      "mae_min": 67.95049461336336,
+      "coverage_pct": 91.64176316772506,
+      "mean_interval_width_min": 431.09019094984944,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-29",
+      "orders": 10872,
+      "mae_min": 71.46621001400965,
+      "coverage_pct": 91.99779249448123,
+      "mean_interval_width_min": 432.8075823353714,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-30",
+      "orders": 10492,
+      "mae_min": 66.91274400563302,
+      "coverage_pct": 91.94624475791079,
+      "mean_interval_width_min": 415.7607304795384,
+      "city": "Shanghai"
+    },
+    {
+      "date": "08-31",
+      "orders": 11079,
+      "mae_min": 67.06890328137676,
+      "coverage_pct": 92.0480187742576,
+      "mean_interval_width_min": 419.7421066666537,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-01",
+      "orders": 9788,
+      "mae_min": 78.0074915157791,
+      "coverage_pct": 90.25337147527584,
+      "mean_interval_width_min": 443.9375865897086,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-02",
+      "orders": 10644,
+      "mae_min": 76.37642548362047,
+      "coverage_pct": 92.13641488162345,
+      "mean_interval_width_min": 466.19254688602837,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-03",
+      "orders": 11582,
+      "mae_min": 75.03862463214635,
+      "coverage_pct": 92.57468485581074,
+      "mean_interval_width_min": 428.0760924000203,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-04",
+      "orders": 12346,
+      "mae_min": 75.41853610625023,
+      "coverage_pct": 91.72201522760407,
+      "mean_interval_width_min": 439.5868514027307,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-05",
+      "orders": 11482,
+      "mae_min": 73.10194396649494,
+      "coverage_pct": 91.9090750740289,
+      "mean_interval_width_min": 423.3497638480125,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-06",
+      "orders": 10494,
+      "mae_min": 73.84221627301132,
+      "coverage_pct": 91.29026110158186,
+      "mean_interval_width_min": 453.8911112606522,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-07",
+      "orders": 8592,
+      "mae_min": 76.79181692752945,
+      "coverage_pct": 88.93156424581005,
+      "mean_interval_width_min": 461.70501167439835,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-08",
+      "orders": 14584,
+      "mae_min": 68.28494293176658,
+      "coverage_pct": 92.85518376302797,
+      "mean_interval_width_min": 453.15931176464835,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-09",
+      "orders": 15967,
+      "mae_min": 69.82550462405668,
+      "coverage_pct": 91.11292039832153,
+      "mean_interval_width_min": 419.7266411146396,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-10",
+      "orders": 11516,
+      "mae_min": 71.48053071547962,
+      "coverage_pct": 90.43938867662384,
+      "mean_interval_width_min": 411.57369039326716,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-11",
+      "orders": 11312,
+      "mae_min": 74.88818062177178,
+      "coverage_pct": 91.92008486562942,
+      "mean_interval_width_min": 437.9212508504088,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-12",
+      "orders": 10361,
+      "mae_min": 72.52004756721242,
+      "coverage_pct": 91.98919023260304,
+      "mean_interval_width_min": 457.1621150484894,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-13",
+      "orders": 9640,
+      "mae_min": 73.53868079246865,
+      "coverage_pct": 91.2655601659751,
+      "mean_interval_width_min": 425.5813563844853,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-14",
+      "orders": 10513,
+      "mae_min": 70.7526462129139,
+      "coverage_pct": 92.30476552839342,
+      "mean_interval_width_min": 424.2142074746677,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-15",
+      "orders": 9365,
+      "mae_min": 74.69397324533976,
+      "coverage_pct": 90.57127602776295,
+      "mean_interval_width_min": 452.9485382921519,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-16",
+      "orders": 10512,
+      "mae_min": 71.50879023328534,
+      "coverage_pct": 91.65715372907154,
+      "mean_interval_width_min": 429.87908061275357,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-17",
+      "orders": 9570,
+      "mae_min": 71.66296733244715,
+      "coverage_pct": 90.18808777429467,
+      "mean_interval_width_min": 436.74656483568555,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-18",
+      "orders": 10921,
+      "mae_min": 70.02430125988232,
+      "coverage_pct": 92.06116655983885,
+      "mean_interval_width_min": 451.57414685022377,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-19",
+      "orders": 10568,
+      "mae_min": 73.1561103119675,
+      "coverage_pct": 91.15253595760787,
+      "mean_interval_width_min": 429.3709143929368,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-20",
+      "orders": 10473,
+      "mae_min": 77.4673569728701,
+      "coverage_pct": 90.59486298099876,
+      "mean_interval_width_min": 444.20534784650783,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-21",
+      "orders": 10281,
+      "mae_min": 75.29630407040139,
+      "coverage_pct": 90.70129364847777,
+      "mean_interval_width_min": 456.6136554020878,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-22",
+      "orders": 10475,
+      "mae_min": 69.38046950999747,
+      "coverage_pct": 91.78997613365155,
+      "mean_interval_width_min": 439.0729229799526,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-23",
+      "orders": 10067,
+      "mae_min": 76.27356516949511,
+      "coverage_pct": 90.83142942286679,
+      "mean_interval_width_min": 440.39981950395895,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-24",
+      "orders": 10846,
+      "mae_min": 69.82506750676478,
+      "coverage_pct": 91.79420984694818,
+      "mean_interval_width_min": 442.43825496923847,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-25",
+      "orders": 10264,
+      "mae_min": 70.10056970231622,
+      "coverage_pct": 91.08534684333594,
+      "mean_interval_width_min": 446.1104911557521,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-26",
+      "orders": 10505,
+      "mae_min": 70.20633490582657,
+      "coverage_pct": 91.73726796763447,
+      "mean_interval_width_min": 436.36652454855323,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-27",
+      "orders": 11940,
+      "mae_min": 67.84702958126387,
+      "coverage_pct": 92.32830820770519,
+      "mean_interval_width_min": 437.53306438467877,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-28",
+      "orders": 11676,
+      "mae_min": 74.13818317038859,
+      "coverage_pct": 91.56389174374786,
+      "mean_interval_width_min": 424.5643307717027,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-29",
+      "orders": 10377,
+      "mae_min": 69.84951673338716,
+      "coverage_pct": 90.57531078346342,
+      "mean_interval_width_min": 432.91471949416916,
+      "city": "Shanghai"
+    },
+    {
+      "date": "09-30",
+      "orders": 10181,
+      "mae_min": 71.7812618282415,
+      "coverage_pct": 90.7180041253315,
+      "mean_interval_width_min": 437.63664398961146,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-01",
+      "orders": 9399,
+      "mae_min": 66.38517418450566,
+      "coverage_pct": 90.17980636237898,
+      "mean_interval_width_min": 431.2359680056635,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-02",
+      "orders": 10893,
+      "mae_min": 63.15207023104323,
+      "coverage_pct": 91.95813825392453,
+      "mean_interval_width_min": 447.71278824880403,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-03",
+      "orders": 10298,
+      "mae_min": 63.78573227630969,
+      "coverage_pct": 90.50301029326083,
+      "mean_interval_width_min": 410.22170730683024,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-04",
+      "orders": 9833,
+      "mae_min": 61.69211294251628,
+      "coverage_pct": 91.04037424997458,
+      "mean_interval_width_min": 408.9771143092198,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-05",
+      "orders": 10300,
+      "mae_min": 61.45522447418319,
+      "coverage_pct": 91.50485436893204,
+      "mean_interval_width_min": 423.8938741017781,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-06",
+      "orders": 9983,
+      "mae_min": 60.12069707066083,
+      "coverage_pct": 91.91625763798457,
+      "mean_interval_width_min": 403.22772506856035,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-07",
+      "orders": 10858,
+      "mae_min": 77.81321153394794,
+      "coverage_pct": 92.1532510591269,
+      "mean_interval_width_min": 427.5602023663371,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-08",
+      "orders": 12202,
+      "mae_min": 73.10442292295457,
+      "coverage_pct": 92.10785117193903,
+      "mean_interval_width_min": 427.24620618544157,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-09",
+      "orders": 12670,
+      "mae_min": 68.68408313197628,
+      "coverage_pct": 92.43093922651934,
+      "mean_interval_width_min": 421.4708326977265,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-10",
+      "orders": 11637,
+      "mae_min": 72.64796108337677,
+      "coverage_pct": 91.6817049067629,
+      "mean_interval_width_min": 432.1256443452302,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-11",
+      "orders": 12605,
+      "mae_min": 67.47355215132673,
+      "coverage_pct": 91.95557318524395,
+      "mean_interval_width_min": 442.613372121946,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-12",
+      "orders": 14403,
+      "mae_min": 69.51784079153357,
+      "coverage_pct": 91.82809136985351,
+      "mean_interval_width_min": 439.1433414804411,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-13",
+      "orders": 15074,
+      "mae_min": 62.83004684570681,
+      "coverage_pct": 91.16359294148866,
+      "mean_interval_width_min": 400.21333980645574,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-14",
+      "orders": 15434,
+      "mae_min": 66.71069911819706,
+      "coverage_pct": 90.45613580406894,
+      "mean_interval_width_min": 394.3037661935642,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-15",
+      "orders": 12930,
+      "mae_min": 71.69983765073722,
+      "coverage_pct": 91.05181747873164,
+      "mean_interval_width_min": 417.31804617932426,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-16",
+      "orders": 13068,
+      "mae_min": 66.79957440215503,
+      "coverage_pct": 91.63605754514845,
+      "mean_interval_width_min": 429.74254356812503,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-17",
+      "orders": 11274,
+      "mae_min": 67.65554166087453,
+      "coverage_pct": 91.47596239134292,
+      "mean_interval_width_min": 431.15518853891564,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-18",
+      "orders": 10581,
+      "mae_min": 68.77145004391208,
+      "coverage_pct": 91.38077686419052,
+      "mean_interval_width_min": 439.9846899193339,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-19",
+      "orders": 10071,
+      "mae_min": 70.8077015869214,
+      "coverage_pct": 90.4875384768146,
+      "mean_interval_width_min": 449.35123518958767,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-20",
+      "orders": 10389,
+      "mae_min": 72.47833704886972,
+      "coverage_pct": 90.10491866397152,
+      "mean_interval_width_min": 457.230367740834,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-21",
+      "orders": 11068,
+      "mae_min": 64.31780123683068,
+      "coverage_pct": 92.2840621611854,
+      "mean_interval_width_min": 448.23754214405216,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-22",
+      "orders": 12468,
+      "mae_min": 59.56238624585553,
+      "coverage_pct": 92.01957009945461,
+      "mean_interval_width_min": 407.6252372608413,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-23",
+      "orders": 11867,
+      "mae_min": 64.27502829607123,
+      "coverage_pct": 91.3036150669925,
+      "mean_interval_width_min": 417.4477592991485,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-24",
+      "orders": 11366,
+      "mae_min": 67.97392099250898,
+      "coverage_pct": 91.64173851838817,
+      "mean_interval_width_min": 440.35385385813186,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-25",
+      "orders": 12719,
+      "mae_min": 68.11592247604885,
+      "coverage_pct": 92.27926723799041,
+      "mean_interval_width_min": 440.0556217302038,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-26",
+      "orders": 15985,
+      "mae_min": 70.13938888662199,
+      "coverage_pct": 92.43040350328432,
+      "mean_interval_width_min": 439.06780651789416,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-27",
+      "orders": 17381,
+      "mae_min": 65.4602543381779,
+      "coverage_pct": 92.53782866348311,
+      "mean_interval_width_min": 434.01915716351493,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-28",
+      "orders": 15220,
+      "mae_min": 72.96835784529968,
+      "coverage_pct": 91.84625492772668,
+      "mean_interval_width_min": 441.438790486912,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-29",
+      "orders": 10908,
+      "mae_min": 77.38489115580653,
+      "coverage_pct": 88.65969930326366,
+      "mean_interval_width_min": 432.83974376880195,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-30",
+      "orders": 12719,
+      "mae_min": 72.28516657021784,
+      "coverage_pct": 92.34216526456483,
+      "mean_interval_width_min": 444.6909391763413,
+      "city": "Shanghai"
+    },
+    {
+      "date": "10-31",
+      "orders": 10726,
+      "mae_min": 75.57322043290506,
+      "coverage_pct": 90.79806078687301,
+      "mean_interval_width_min": 452.0321307282499,
+      "city": "Shanghai"
+    }
+  ],
+  "sources": {
+    "Yantai": {
+      "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/main/data/delivery_yt-00000-of-00001-cc85c1fcb1d10955.parquet",
+      "sha256": "2c5e5566ca8e4976e215822d8d5f3d5db157aba0dfe85a952b0cb357dee0ec5d",
+      "raw": 206431,
+      "valid": 206431
+    },
+    "Chongqing": {
+      "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/main/data/delivery_cq-00000-of-00001-465887add76aeabc.parquet",
+      "sha256": "ea503be5d475aa9a3ceb27f09ce6f910f48a02e78122428fbb4f9c724820323b",
+      "raw": 931351,
+      "valid": 931348
+    },
+    "Jilin": {
+      "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/main/data/delivery_jl-00000-of-00001-a4fbefe3c368583c.parquet",
+      "sha256": "ed0296b83d84f739bb91ab3d3cf1a430cf71e3793e25ddf50f88aa3ef34b51fc",
+      "raw": 31415,
+      "valid": 31415
+    },
+    "Shanghai": {
+      "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/main/data/delivery_sh-00000-of-00001-ad9a4b1d79823540.parquet",
+      "sha256": "a0561b186b924ffb6ac2612acbd8fd94ab75a752b3bd70276e5fa7b335a778f7",
+      "raw": 1483864,
+      "valid": 1483864
+    }
+  },
+  "train_ranges": {
+    "planned_km": {
+      "p01": 0.1932990991111011,
+      "p99": 21.214683817076512
+    },
+    "backlog": {
+      "p01": 0.0,
+      "p99": 30.0
+    },
+    "accepted_hour": {
+      "p01": 0.0,
+      "p99": 26.0
+    },
+    "completed_hour": {
+      "p01": 0.0,
+      "p99": 5.0
+    },
+    "completed_day": {
+      "p01": 0.0,
+      "p99": 45.0
+    },
+    "mean_completed_duration_day": {
+      "p01": 54.0,
+      "p99": 2145.0
+    }
+  },
+  "software": {
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  },
+  "note": "Accept-to-complete minutes. Known earlier events only, no same-timestamp ordering. Yantai/Chongqing later replay; Jilin previously inspected; Shanghai independent city not used in training, selection or calibration; external interval coverage is not guaranteed. No production data. Training sampled at up to 300k per city."
+}

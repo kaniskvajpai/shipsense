@@ -1,0 +1,85 @@
+{
+  "source_files": {
+    "lade_yt.parquet": {
+      "url": "https://huggingface.co/datasets/Cainiao-AI/LaDe-D/resolve/main/data/delivery_yt-00000-of-00001-cc85c1fcb1d10955.parquet",
+      "sha256": "2c5e5566ca8e4976e215822d8d5f3d5db157aba0dfe85a952b0cb357dee0ec5d",
+      "bytes": 14807092
+    },
+    "new_route_data.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_apply_inputs/new_route_data.json",
+      "sha256": "5b6292cf03ed6abc1a8e37a61405c05e14751dc2820a0856f04fd14563f362a3",
+      "bytes": 178703
+    },
+    "new_package_data.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_apply_inputs/new_package_data.json",
+      "sha256": "27fc132c7f9de5498301844e27e0d57eba7898bd2f2a247c51742d5b87400c95",
+      "bytes": 717877
+    },
+    "new_travel_times.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_apply_inputs/new_travel_times.json",
+      "sha256": "3a96c295d70f1eb372c89126e77e69f60d7bb1b9d38b2a913777d9341d560ab6",
+      "bytes": 4310705
+    },
+    "new_actual_sequences.json": {
+      "url": "https://amazon-last-mile-challenges.s3.us-west-2.amazonaws.com/almrrc2021/almrrc2021-data-training/model_score_inputs/new_actual_sequences.json",
+      "sha256": "174625ccf3e0aed722f1129feee558ee5672372a3757d475072f7e04c300c2db",
+      "bytes": 21937
+    }
+  },
+  "raw_orders": 206431,
+  "valid_orders": 206431,
+  "excluded_at_split_for_completion": 38,
+  "date_note": "Month-day order only; source does not establish a calendar year. No weekday inferred.",
+  "split": {
+    "train_before": "08-19",
+    "test_from": "09-25",
+    "train_end": "08-18",
+    "test_end": "10-31"
+  },
+  "eta": {
+    "train_n": 120662,
+    "calibration_n": 42737,
+    "test_n": 42994,
+    "baseline_mae_min": 132.03408615155604,
+    "model_mae_min": 106.19311074648559,
+    "global_median_mae_min": 159.277341024329,
+    "interval_halfwidth_min": 225.00123623596693,
+    "coverage": 0.9046378564450853,
+    "interval_width_min": 405.07474667052816,
+    "validation_mae_min": 103.98489056205551,
+    "feature_names": [
+      "lat",
+      "lng",
+      "planned_km",
+      "hour_sin",
+      "hour_cos",
+      "region_id",
+      "aoi_type"
+    ]
+  },
+  "demand": {
+    "selection": "trailing_mean7",
+    "validation_mae": {
+      "last_week": 14.294117647058824,
+      "trailing_mean7": 10.010447422212128,
+      "gradient_boosting": 10.403825348081051
+    },
+    "test_mae": 10.634567340449692,
+    "baseline_mae": 14.731319554848966,
+    "test_region_days": 629,
+    "test_days": 37,
+    "test_orders": 42994,
+    "note": "One-day-ahead rolling historical replay; observed prior days available, not recursive multi-day forecast."
+  },
+  "route_pilot_n": 13,
+  "seed": 42,
+  "warehouse_note": "Hypothetical uncapacitated p-median among 12 train-only cluster candidates; straight-line distances, no lease costs or road networks.",
+  "benchmark_version": "2.0.0",
+  "software_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "pyarrow": "25.0.1",
+    "threadpoolctl": "3.6.0"
+  }
+}

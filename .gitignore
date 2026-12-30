@@ -221,3 +221,13 @@ output.txt
 check_predictions.py
 venv_routing/
 !models/eta_live_model.pkl
+# Local-only benchmark raw data
+data/benchmark_cache/
+web/node_modules/
+web/dist/
+
+# Runtime state and secret variants
+.shipsense_runtime/
+.env.*
+*.pem
+*.key

@@ -1,0 +1,45 @@
+{
+  "selected": "weighted7",
+  "tune_mae": {
+    "last_week": 26.188712522045854,
+    "mean7": 17.724363819601916,
+    "mean14": 19.493323255228017,
+    "median7": 18.393298059964728,
+    "weighted7": 16.14868354749307
+  },
+  "calibration_residual_buffer_orders": 28.64285714285714,
+  "calibration_region_days": 1197,
+  "evaluations": {
+    "Yantai": {
+      "region_days": 629,
+      "recorded_orders": 42994,
+      "mae": 10.077901430842607,
+      "baseline_mae": 14.731319554848966,
+      "wape_pct": 14.74391775596595,
+      "upper_coverage_pct": 96.50238473767885,
+      "underprediction_pct": 51.35135135135135,
+      "split": "later replay"
+    },
+    "Chongqing": {
+      "region_days": 3450,
+      "recorded_orders": 296529,
+      "mae": 24.62368530020704,
+      "baseline_mae": 48.40260869565218,
+      "wape_pct": 28.64870359584199,
+      "upper_coverage_pct": 88.34782608695653,
+      "underprediction_pct": 28.086956521739133,
+      "split": "later replay"
+    },
+    "Shanghai": {
+      "region_days": 1813,
+      "recorded_orders": 434946,
+      "mae": 39.893329918840124,
+      "baseline_mae": 57.61665747380033,
+      "wape_pct": 16.62887051331824,
+      "upper_coverage_pct": 73.96580253723111,
+      "underprediction_pct": 52.178709321566465,
+      "split": "external city later replay; not used in selection/calibration"
+    }
+  },
+  "note": "One-day-ahead observed 14-day input window, fixed training-era region universe; zero means no recorded acceptance. Shanghai not used to select or calibrate this forecast. Upper 90% empirical target, no guaranteed future coverage. Recorded deliveries do not represent all market demand."
+}
