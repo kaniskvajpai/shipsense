@@ -1,0 +1,26 @@
+/* Maritime Command. Self-hosted Google Fonts via Fontsource (offline and CSP-friendly). */
+:root {
+  --surface-canvas: #071117;
+  --surface-sidebar: #0A161E;
+  --surface-card: #0E1C26;
+  --surface-card-hover: #132533;
+  --surface-glass: rgba(14, 28, 38, 0.78);
+  --border-default: rgba(148, 163, 184, 0.12);
+  --border-subtle-top: rgba(255, 255, 255, 0.08);
+  --border-focus: #14B8A6;
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-tertiary: #64748B;
+  --signal-model: #14B8A6;
+  --signal-model-bg: rgba(20, 184, 166, 0.12);
+  --signal-baseline: #64748B;
+  --signal-hub: #F59E0B;
+  --signal-anomaly: #F43F5E;
+  --signal-cyan: #06B6D4;
+  --signal-teal-text: #2DD4BF;
+  --font-ui: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace;
+  color-scheme: dark;
+}
+.tabular-nums { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.ops-card { background: var(--surface-card); border: 1px solid var(--border-default); border-top-color: var(--border-subtle-top); border-radius: 12px; }

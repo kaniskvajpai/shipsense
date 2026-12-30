@@ -1,0 +1,17 @@
+# Public noncommercial portfolio demo only. No paid services or database.
+services:
+  - type: web
+    name: shipsense-logistics-atlas
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: SHIPSENSE_PUBLIC_MODE
+        value: '1'
+      - key: OMP_NUM_THREADS
+        value: '2'
+      - key: OPENBLAS_NUM_THREADS
+        value: '1'
+      - key: MKL_NUM_THREADS
+        value: '1'

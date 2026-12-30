@@ -1,0 +1,25 @@
+# Optional local operational telemetry database (not required for the Windows demo).
+services:
+  app:
+    build: .
+    ports: ['127.0.0.1:8000:8000']
+    environment:
+      SHIPSENSE_DATABASE_URL: postgresql://shipsense:${POSTGRES_PASSWORD:?set a local POSTGRES_PASSWORD}@postgres:5432/shipsense
+      SHIPSENSE_PUBLIC_MODE: '1'
+    depends_on:
+      postgres:
+        condition: service_healthy
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: shipsense
+      POSTGRES_DB: shipsense
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set a local POSTGRES_PASSWORD}
+    volumes: [telemetry:/var/lib/postgresql/data]
+    healthcheck:
+      test: ['CMD-SHELL','pg_isready -U shipsense -d shipsense']
+      interval: 5s
+      timeout: 3s
+      retries: 12
+volumes:
+  telemetry:

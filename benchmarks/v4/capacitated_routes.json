@@ -1,0 +1,429 @@
+{
+  "solver": "OR-Tools 9.15.6755",
+  "scenarios": [
+    {
+      "route": 1,
+      "stops": 192,
+      "total_package_volume_cm3": 3792289,
+      "vehicle_capacity_cm3": 2123763,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 312.9566666666667,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 312.9566666666667,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          2123686,
+          1668603
+        ],
+        "served_stops": 192
+      },
+      "ortools": {
+        "driving_min": 290.3866666666667,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 290.3866666666667,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          2115191,
+          1677098
+        ],
+        "served_stops": 192
+      }
+    },
+    {
+      "route": 2,
+      "stops": 132,
+      "total_package_volume_cm3": 3377459,
+      "vehicle_capacity_cm3": 2123763,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 269.90500000000003,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 269.90500000000003,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          2123282,
+          1254177
+        ],
+        "served_stops": 132
+      },
+      "ortools": {
+        "driving_min": 245.57333333333335,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 245.57333333333335,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          2095336,
+          1282123
+        ],
+        "served_stops": 132
+      }
+    },
+    {
+      "route": 3,
+      "stops": 165,
+      "total_package_volume_cm3": 2390197,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 361.14000000000004,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 361.14000000000004,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1656357,
+          733840
+        ],
+        "served_stops": 165
+      },
+      "ortools": {
+        "driving_min": 328.685,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 328.685,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1582613,
+          807584
+        ],
+        "served_stops": 165
+      }
+    },
+    {
+      "route": 4,
+      "stops": 150,
+      "total_package_volume_cm3": 2276989,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 357.2366666666667,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 357.2366666666667,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1656148,
+          620841
+        ],
+        "served_stops": 150
+      },
+      "ortools": {
+        "driving_min": 315.72833333333335,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 315.72833333333335,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1654247,
+          622742
+        ],
+        "served_stops": 150
+      }
+    },
+    {
+      "route": 5,
+      "stops": 167,
+      "total_package_volume_cm3": 2385009,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 274.9216666666667,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 274.9216666666667,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1656500,
+          728509
+        ],
+        "served_stops": 167
+      },
+      "ortools": {
+        "driving_min": 243.76500000000001,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 243.76500000000001,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1447497,
+          937512
+        ],
+        "served_stops": 167
+      }
+    },
+    {
+      "route": 6,
+      "stops": 181,
+      "total_package_volume_cm3": 3398175,
+      "vehicle_capacity_cm3": 2123763,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 372.0633333333333,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 372.0633333333333,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          2123331,
+          1274844
+        ],
+        "served_stops": 181
+      },
+      "ortools": {
+        "driving_min": 319.06499999999994,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 319.06499999999994,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1845162,
+          1553013
+        ],
+        "served_stops": 181
+      }
+    },
+    {
+      "route": 7,
+      "stops": 186,
+      "total_package_volume_cm3": 2927240,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 318.0633333333334,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 318.0633333333334,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1656360,
+          1270880
+        ],
+        "served_stops": 186
+      },
+      "ortools": {
+        "driving_min": 272.3833333333333,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 272.3833333333333,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1634078,
+          1293162
+        ],
+        "served_stops": 186
+      }
+    },
+    {
+      "route": 8,
+      "stops": 139,
+      "total_package_volume_cm3": 1818036,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 304.69166666666666,
+        "lateness_min": 55.54666666666665,
+        "late_stops": 1,
+        "objective_min": 415.78499999999997,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1655945,
+          162091
+        ],
+        "served_stops": 139
+      },
+      "ortools": {
+        "driving_min": 266.7366666666667,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 266.7366666666667,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          577095,
+          1240941
+        ],
+        "served_stops": 139
+      }
+    },
+    {
+      "route": 9,
+      "stops": 139,
+      "total_package_volume_cm3": 1503926,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 229.05,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 229.05,
+        "vehicles_used": 1,
+        "volume_by_vehicle_cm3": [
+          1503926,
+          0
+        ],
+        "served_stops": 139
+      },
+      "ortools": {
+        "driving_min": 207.98999999999998,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 207.98999999999998,
+        "vehicles_used": 1,
+        "volume_by_vehicle_cm3": [
+          1503926,
+          0
+        ],
+        "served_stops": 139
+      }
+    },
+    {
+      "route": 10,
+      "stops": 153,
+      "total_package_volume_cm3": 3280105,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 240.60333333333332,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 240.60333333333332,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1656535,
+          1623570
+        ],
+        "served_stops": 153
+      },
+      "ortools": {
+        "driving_min": 212.90666666666667,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 212.90666666666667,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1624547,
+          1655558
+        ],
+        "served_stops": 153
+      }
+    },
+    {
+      "route": 11,
+      "stops": 104,
+      "total_package_volume_cm3": 2587848,
+      "vehicle_capacity_cm3": 2123763,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 223.41333333333336,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 223.41333333333336,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          2123128,
+          464720
+        ],
+        "served_stops": 104
+      },
+      "ortools": {
+        "driving_min": 203.19500000000002,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 203.19500000000002,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          574960,
+          2012888
+        ],
+        "served_stops": 104
+      }
+    },
+    {
+      "route": 12,
+      "stops": 157,
+      "total_package_volume_cm3": 2700864,
+      "vehicle_capacity_cm3": 1656535,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 305.79666666666657,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 305.79666666666657,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1655846,
+          1045018
+        ],
+        "served_stops": 157
+      },
+      "ortools": {
+        "driving_min": 285.08666666666664,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 285.08666666666664,
+        "vehicles_used": 2,
+        "volume_by_vehicle_cm3": [
+          1628647,
+          1072217
+        ],
+        "served_stops": 157
+      }
+    },
+    {
+      "route": 13,
+      "stops": 173,
+      "total_package_volume_cm3": 2101911,
+      "vehicle_capacity_cm3": 2123763,
+      "vehicles_available": 2,
+      "nearest_capacity_split": {
+        "driving_min": 279.29833333333335,
+        "lateness_min": 45.16333333333356,
+        "late_stops": 1,
+        "objective_min": 369.62500000000045,
+        "vehicles_used": 1,
+        "volume_by_vehicle_cm3": [
+          2101911,
+          0
+        ],
+        "served_stops": 173
+      },
+      "ortools": {
+        "driving_min": 265.52000000000004,
+        "lateness_min": 0.0,
+        "late_stops": 0,
+        "objective_min": 265.52000000000004,
+        "vehicles_used": 1,
+        "volume_by_vehicle_cm3": [
+          2101911,
+          0
+        ],
+        "served_stops": 173
+      }
+    }
+  ],
+  "solved": 13,
+  "total": 13,
+  "facility_time_matrix": [
+    {
+      "hubs": 1,
+      "weighted_mean_min": 5.05326164874552
+    },
+    {
+      "hubs": 2,
+      "weighted_mean_min": 3.316259367872271
+    },
+    {
+      "hubs": 3,
+      "weighted_mean_min": 2.797999348321929
+    },
+    {
+      "hubs": 4,
+      "weighted_mean_min": 2.5019224503095474
+    }
+  ],
+  "note": "Two hypothetical vehicles each half original executor volume, identical departure, hard volume limits, soft upper time windows and conservative earliest windows; two-second OR-Tools search, feasible solution not globally optimal. Facility matrix scenario uses stop-to-stop historical matrix and random half split, not Yantai locations or actual depots. No observed operational savings."
+}

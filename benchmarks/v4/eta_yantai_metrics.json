@@ -1,0 +1,39 @@
+{
+  "version": "eta-v4-yantai-specialist",
+  "training_rows": 120662,
+  "validation": {
+    "31": {
+      "orders": 21519,
+      "mae_min": 104.46328175386964,
+      "median_abs_error_min": 61.07149474431358,
+      "p90_abs_error_min": 228.7839743337076,
+      "rmse_min": 204.24552875602555,
+      "bias_min": -41.13859773245862,
+      "within_30_min_pct": 27.649983735303685
+    },
+    "63": {
+      "orders": 21519,
+      "mae_min": 99.88583752133854,
+      "median_abs_error_min": 56.42928021174012,
+      "p90_abs_error_min": 226.08760851958615,
+      "rmse_min": 194.78272346662212,
+      "bias_min": -40.398983518433866,
+      "within_30_min_pct": 29.91310005111762
+    }
+  },
+  "selected_leaves": 63,
+  "calibration_rows": 21196,
+  "evaluation": {
+    "orders": 42994,
+    "mae_min": 102.46391785729351,
+    "median_abs_error_min": 59.33546891092317,
+    "p90_abs_error_min": 215.9997563773426,
+    "rmse_min": 220.63300149595278,
+    "bias_min": -32.49989676922225,
+    "within_30_min_pct": 28.357445224915107,
+    "coverage_pct": 89.91254593664232,
+    "mean_interval_width_min": 426.3518625887127,
+    "baseline_mae_min": 159.277341024329
+  },
+  "note": "Yantai coordinate-aware specialist; held-out dates previously inspected, so retrospective improvement, not a new independent test. Quantile interval with independent calibration, no live guarantee."
+}
